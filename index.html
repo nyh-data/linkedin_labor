@@ -1,0 +1,2153 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Thị Trường Lao Động Việt Nam · LinkedIn 2025</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Noto+Serif:ital,wght@0,400;0,600;1,400&display=swap" rel="stylesheet">
+<script src="https://cdnjs.cloudflare.com/ajax/libs/Chart.js/4.4.1/chart.umd.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/chartjs-plugin-annotation@3.0.1/dist/chartjs-plugin-annotation.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/echarts@5.4.3/dist/echarts.min.js"></script>
+<style>
+:root{
+  --brand-primary:#8B5CF6;
+  --brand-accent:#EC4899;
+  --brand-secondary:#06B6D4;
+  --brand-warm:#F59E0B;
+  --brand-success:#10B981;
+  --brand-danger:#EF4444;
+  --brand-indigo:#6366F1;
+  --ink-900:#0F172A;
+  --ink-700:#334155;
+  --ink-500:#64748B;
+  --ink-400:#94A3B8;
+  --ink-300:#CBD5E1;
+  --ink-200:#E2E8F0;
+  --ink-100:#F1F5F9;
+  --ink-50:#F8FAFC;
+  --paper:#FFFFFF;
+  --bg:#FAFAFB;
+  --shadow-sm:0 1px 2px rgba(15,23,42,.05);
+  --shadow-md:0 4px 14px rgba(15,23,42,.06),0 1px 3px rgba(15,23,42,.04);
+  --shadow-lg:0 12px 32px rgba(139,92,246,.10),0 4px 12px rgba(15,23,42,.06);
+  --radius-sm:8px;
+  --radius-md:14px;
+  --radius-lg:22px;
+  --radius-xl:28px;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{
+  font-family:'Inter',-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif;
+  background:var(--bg);
+  color:var(--ink-900);
+  line-height:1.6;
+  -webkit-font-smoothing:antialiased;
+  overflow-x:hidden;
+}
+.serif{font-family:'Noto Serif',Georgia,serif}
+.italic{font-style:italic}
+
+nav.topnav{
+  position:sticky;top:0;z-index:100;
+  background:rgba(255,255,255,.85);
+  backdrop-filter:blur(20px) saturate(180%);
+  -webkit-backdrop-filter:blur(20px) saturate(180%);
+  border-bottom:1px solid var(--ink-200);
+}
+nav.topnav .inner{
+  max-width:1280px;margin:0 auto;
+  display:flex;align-items:center;gap:24px;
+  padding:14px 32px;
+}
+nav.topnav .brand{
+  font-weight:800;font-size:15px;letter-spacing:-.02em;
+  background:linear-gradient(135deg,var(--brand-primary),var(--brand-accent));
+  -webkit-background-clip:text;background-clip:text;color:transparent;
+  white-space:nowrap;
+}
+nav.topnav .pills{
+  display:flex;gap:6px;flex-wrap:wrap;
+  flex:1;justify-content:flex-end;
+}
+nav.topnav .pill{
+  font-size:12px;font-weight:600;
+  padding:7px 12px;border-radius:999px;
+  color:var(--ink-700);text-decoration:none;
+  border:1px solid transparent;
+  transition:all .2s;
+  white-space:nowrap;
+}
+nav.topnav .pill:hover{
+  background:rgba(139,92,246,.08);
+  color:var(--brand-primary);
+  border-color:rgba(139,92,246,.2);
+}
+nav.topnav .pill .num{
+  color:var(--brand-primary);
+  font-weight:700;
+  margin-right:4px;
+}
+
+.wrap{max-width:1200px;margin:0 auto;padding:0 32px}
+section{padding:96px 0;position:relative}
+section.alt{background:linear-gradient(180deg,#FEF7FF 0%,#F8FAFC 100%)}
+
+.hero{
+  padding:120px 32px 80px;
+  background:
+    radial-gradient(ellipse 80% 60% at 20% 20%,rgba(139,92,246,.08),transparent 70%),
+    radial-gradient(ellipse 70% 50% at 80% 30%,rgba(236,72,153,.08),transparent 70%),
+    radial-gradient(ellipse 60% 50% at 50% 90%,rgba(6,182,212,.06),transparent 70%);
+  position:relative;
+}
+.hero .inner{max-width:1200px;margin:0 auto}
+.hero .eyebrow{
+  display:inline-flex;align-items:center;gap:8px;
+  padding:6px 14px;border-radius:999px;
+  background:rgba(139,92,246,.1);
+  color:var(--brand-primary);
+  font-size:11px;font-weight:700;letter-spacing:.12em;
+  text-transform:uppercase;
+  margin-bottom:24px;
+  border:1px solid rgba(139,92,246,.2);
+}
+.hero .eyebrow .dot{
+  width:6px;height:6px;border-radius:50%;
+  background:var(--brand-primary);
+  box-shadow:0 0 0 3px rgba(139,92,246,.25);
+}
+.hero h1{
+  font-family:'Noto Serif',serif;
+  font-size:clamp(38px,5.5vw,68px);
+  font-weight:600;
+  letter-spacing:-.02em;
+  line-height:1.05;
+  margin-bottom:24px;
+  color:var(--ink-900);
+}
+.hero h1 .accent{
+  background:linear-gradient(120deg,var(--brand-primary),var(--brand-accent) 60%,var(--brand-secondary));
+  -webkit-background-clip:text;background-clip:text;color:transparent;
+  font-style:italic;
+}
+.hero .lead{
+  font-size:19px;color:var(--ink-700);
+  max-width:760px;margin-bottom:48px;
+}
+
+.hero-kpis{
+  display:grid;grid-template-columns:repeat(4,1fr);gap:18px;
+  margin-top:56px;
+}
+.hero-kpi{
+  background:var(--paper);
+  border:1px solid var(--ink-200);
+  border-radius:var(--radius-md);
+  padding:22px 24px;
+  position:relative;overflow:hidden;
+  transition:transform .3s,box-shadow .3s;
+}
+.hero-kpi:hover{transform:translateY(-2px);box-shadow:var(--shadow-md)}
+.hero-kpi::before{
+  content:'';position:absolute;top:0;left:0;right:0;height:3px;
+  background:linear-gradient(90deg,var(--brand-primary),var(--brand-accent));
+}
+.hero-kpi .v{
+  font-size:34px;font-weight:800;letter-spacing:-.02em;
+  background:linear-gradient(135deg,var(--brand-primary),var(--brand-accent));
+  -webkit-background-clip:text;background-clip:text;color:transparent;
+  line-height:1.1;margin-bottom:6px;
+}
+.hero-kpi .l{font-size:13px;color:var(--ink-700);font-weight:500;line-height:1.4}
+
+.hero-thesis{
+  margin-top:64px;
+  padding:32px 36px;
+  border-left:4px solid var(--brand-primary);
+  background:linear-gradient(90deg,rgba(139,92,246,.06),transparent);
+  border-radius:0 var(--radius-md) var(--radius-md) 0;
+  font-family:'Noto Serif',serif;
+  font-size:21px;font-style:italic;
+  color:var(--ink-900);line-height:1.5;
+  max-width:920px;
+}
+.hero-thesis::before{
+  content:'"';font-size:72px;line-height:0;
+  vertical-align:-22px;margin-right:6px;
+  color:var(--brand-primary);opacity:.4;
+}
+.hero-audience{
+  margin-top:24px;
+  font-size:13px;color:var(--ink-500);
+  letter-spacing:.02em;
+}
+.hero-audience strong{color:var(--ink-700)}
+
+.section-tag{
+  display:inline-flex;align-items:center;gap:10px;
+  font-size:11px;font-weight:700;letter-spacing:.18em;text-transform:uppercase;
+  color:var(--brand-primary);margin-bottom:18px;
+}
+.section-tag .num{
+  display:inline-flex;align-items:center;justify-content:center;
+  width:28px;height:28px;border-radius:50%;
+  background:linear-gradient(135deg,var(--brand-primary),var(--brand-accent));
+  color:#fff;font-size:13px;font-weight:800;
+  letter-spacing:0;
+}
+.section-question{
+  font-family:'Noto Serif',serif;
+  font-size:clamp(28px,3.6vw,44px);
+  font-weight:600;letter-spacing:-.015em;
+  line-height:1.15;color:var(--ink-900);
+  margin-bottom:18px;font-style:italic;
+}
+.section-purpose{
+  font-size:16px;color:var(--ink-500);
+  max-width:760px;margin-bottom:48px;
+}
+
+.kpi-row{
+  display:grid;grid-template-columns:repeat(4,1fr);gap:18px;
+  margin-bottom:48px;
+}
+.kpi-card{
+  background:var(--paper);border:1px solid var(--ink-200);
+  border-radius:var(--radius-md);
+  padding:24px;
+  transition:transform .3s,border-color .3s;
+}
+.kpi-card:hover{transform:translateY(-2px);border-color:var(--brand-primary)}
+.kpi-card .k{font-size:11px;font-weight:600;color:var(--ink-500);text-transform:uppercase;letter-spacing:.1em;margin-bottom:10px}
+.kpi-card .v{font-size:30px;font-weight:800;color:var(--ink-900);letter-spacing:-.02em;line-height:1.1}
+.kpi-card .v .small{font-size:18px;color:var(--ink-500);font-weight:600}
+
+.chart-card{
+  background:var(--paper);
+  border:1px solid var(--ink-200);
+  border-radius:var(--radius-lg);
+  padding:32px;
+  margin-bottom:32px;
+  box-shadow:var(--shadow-sm);
+}
+.chart-card.featured{
+  background:linear-gradient(135deg,#FFFFFF 0%,#FAF5FF 100%);
+  border:1px solid rgba(139,92,246,.2);
+  box-shadow:var(--shadow-lg);
+}
+.chart-head{margin-bottom:24px}
+.chart-title{
+  font-family:'Noto Serif',serif;
+  font-size:24px;font-weight:600;
+  color:var(--ink-900);letter-spacing:-.01em;
+  margin-bottom:8px;line-height:1.3;
+}
+.chart-sub{font-size:14px;color:var(--ink-500);max-width:720px}
+.chart-body{position:relative;width:100%}
+.chart-body canvas{max-width:100%}
+.chart-caption{
+  font-size:12px;color:var(--ink-500);
+  margin-top:18px;padding-top:18px;
+  border-top:1px solid var(--ink-100);
+  font-style:italic;
+}
+
+.donut-grid{
+  display:grid;grid-template-columns:1fr 1fr;gap:32px;
+  align-items:center;
+}
+.donut-block{text-align:center}
+.donut-block h4{
+  font-size:14px;font-weight:700;color:var(--ink-700);
+  letter-spacing:.04em;margin-bottom:18px;
+  text-transform:uppercase;
+}
+.donut-canvas-wrap{position:relative;height:280px;display:flex;align-items:center;justify-content:center}
+.donut-legend{
+  display:flex;flex-direction:column;gap:8px;margin-top:18px;
+  text-align:left;max-width:280px;margin-left:auto;margin-right:auto;
+}
+.donut-legend .item{
+  display:flex;align-items:center;gap:10px;
+  font-size:13px;color:var(--ink-700);
+}
+.donut-legend .swatch{
+  width:14px;height:14px;border-radius:4px;flex-shrink:0;
+}
+.donut-legend .lbl{flex:1}
+.donut-legend .val{font-weight:700;color:var(--ink-900)}
+
+.callout{
+  margin:48px 0;
+  padding:28px 32px;
+  border-radius:var(--radius-md);
+  display:flex;gap:18px;
+  border-left:4px solid;
+}
+.callout.warn{
+  background:linear-gradient(90deg,rgba(245,158,11,.08),rgba(245,158,11,.02));
+  border-color:var(--brand-warm);
+}
+.callout.insight{
+  background:linear-gradient(90deg,rgba(139,92,246,.06),rgba(139,92,246,.01));
+  border-color:var(--brand-primary);
+}
+.callout.danger{
+  background:linear-gradient(90deg,rgba(239,68,68,.06),rgba(239,68,68,.01));
+  border-color:var(--brand-danger);
+}
+.callout .icon{font-size:24px;flex-shrink:0;line-height:1}
+.callout .txt{font-family:'Noto Serif',serif;font-size:17px;color:var(--ink-900);line-height:1.55;font-style:italic}
+
+.bridge{
+  text-align:center;
+  margin:64px 0 0;padding:0 16px;
+  font-family:'Noto Serif',serif;
+  font-size:17px;font-style:italic;
+  color:var(--ink-500);
+  position:relative;
+}
+.bridge::before{
+  content:'';display:block;width:48px;height:1px;
+  background:var(--ink-300);margin:0 auto 18px;
+}
+
+.insight-grid{
+  display:grid;grid-template-columns:repeat(3,1fr);gap:18px;
+  margin:48px 0;
+}
+.insight-card{
+  background:var(--paper);
+  border:1px solid var(--ink-200);
+  border-radius:var(--radius-md);
+  padding:24px;
+  position:relative;
+  transition:transform .3s,box-shadow .3s;
+}
+.insight-card:hover{transform:translateY(-2px);box-shadow:var(--shadow-md)}
+.insight-card.accent{
+  background:linear-gradient(135deg,rgba(139,92,246,.04),rgba(236,72,153,.04));
+  border-color:rgba(139,92,246,.25);
+}
+.insight-card .badge{
+  display:inline-flex;align-items:center;justify-content:center;
+  min-width:42px;height:42px;padding:0 12px;
+  border-radius:12px;
+  background:var(--brand-primary);color:#fff;
+  font-weight:800;font-size:18px;
+  margin-bottom:14px;
+}
+.insight-card.accent .badge{background:linear-gradient(135deg,var(--brand-primary),var(--brand-accent))}
+.insight-card h5{
+  font-size:16px;font-weight:700;color:var(--ink-900);
+  margin-bottom:8px;line-height:1.35;
+}
+.insight-card p{font-size:14px;color:var(--ink-700);line-height:1.55}
+
+.story-grid{
+  display:grid;grid-template-columns:1fr 1fr;gap:24px;
+  margin:48px 0;
+}
+.story-card{
+  background:var(--paper);border:1px solid var(--ink-200);
+  border-radius:var(--radius-md);padding:28px;
+}
+.story-card .when{
+  font-size:13px;font-weight:700;color:var(--brand-primary);
+  text-transform:uppercase;letter-spacing:.08em;margin-bottom:12px;
+}
+.story-card h5{font-size:18px;font-weight:700;color:var(--ink-900);margin-bottom:12px;line-height:1.35}
+.story-card .action{
+  margin-top:14px;padding:14px;
+  background:rgba(139,92,246,.05);border-radius:8px;
+  font-size:14px;color:var(--ink-700);
+}
+.story-card .action b{color:var(--brand-primary)}
+
+.hm2-wrap{
+  display:grid;grid-template-columns:1fr 360px;gap:24px;
+  align-items:start;
+}
+.hm2-table{
+  width:100%;border-collapse:separate;border-spacing:3px;
+  font-size:12px;
+}
+.hm2-table th{
+  font-weight:600;color:var(--ink-500);
+  padding:6px 4px;font-size:11px;text-align:center;
+}
+.hm2-table th.row{text-align:left;padding-left:12px;min-width:130px}
+.hm2-table tbody tr{cursor:pointer;transition:opacity .25s}
+.hm2-table tbody tr.dim{opacity:.25}
+.hm2-table tbody tr.hm2-active td.label{
+  background:linear-gradient(90deg,var(--brand-primary),var(--brand-accent));
+  color:#fff;
+}
+.hm2-table tbody tr.hm2-active td.cell{
+  outline:1.5px solid var(--brand-primary);
+  outline-offset:-1px;
+}
+.hm2-table td.label{
+  padding:9px 12px;font-weight:600;color:var(--ink-900);
+  background:var(--ink-50);border-radius:6px;font-size:12px;
+  transition:all .25s;
+}
+.hm2-table td.cell{
+  padding:0;width:42px;height:34px;
+  border-radius:5px;text-align:center;
+  font-weight:600;font-size:11px;
+  transition:transform .2s;
+}
+.hm2-table td.cell:hover{transform:scale(1.08)}
+
+.hm2-panel{
+  position:sticky;top:88px;
+  background:linear-gradient(135deg,#FAF5FF,#FDF2F8);
+  border:1px solid rgba(139,92,246,.2);
+  border-radius:var(--radius-md);
+  padding:24px;
+  min-height:280px;
+}
+.hm2-panel .panel-tag{
+  font-size:11px;font-weight:700;color:var(--brand-primary);
+  text-transform:uppercase;letter-spacing:.1em;margin-bottom:10px;
+}
+.hm2-panel h5{font-size:18px;font-weight:700;color:var(--ink-900);margin-bottom:14px}
+.hm2-panel .pattern{
+  font-size:13px;color:var(--ink-700);
+  padding:10px 12px;background:#fff;border-radius:8px;
+  border-left:3px solid var(--brand-primary);margin-bottom:14px;
+}
+.hm2-panel .reason{font-size:14px;color:var(--ink-700);margin-bottom:16px;line-height:1.5}
+.hm2-panel .action{
+  padding:14px;
+  background:#fff;border-radius:8px;
+  font-size:14px;color:var(--ink-700);line-height:1.5;
+  border:1px solid rgba(139,92,246,.15);
+}
+.hm2-panel .action b{color:var(--brand-primary)}
+.hm2-legend{
+  display:flex;align-items:center;gap:16px;
+  margin-top:18px;font-size:11px;color:var(--ink-500);
+  flex-wrap:wrap;
+}
+.hm2-legend .swatch{
+  display:inline-block;width:14px;height:14px;
+  border-radius:3px;margin-right:6px;vertical-align:middle;
+}
+
+.bip-controls{
+  display:flex;align-items:center;gap:14px;
+  margin-bottom:18px;flex-wrap:wrap;
+}
+.bip-controls label{font-size:13px;color:var(--ink-700);font-weight:600}
+.bip-controls select{
+  padding:9px 14px;border:1px solid var(--ink-300);
+  border-radius:8px;background:#fff;
+  font-size:13px;color:var(--ink-900);
+  font-family:inherit;cursor:pointer;
+  min-width:200px;
+}
+.bip-controls select:focus{outline:none;border-color:var(--brand-primary)}
+.bipartite-svg{width:100%;height:auto;display:block}
+.bip-legend{
+  display:flex;gap:20px;flex-wrap:wrap;
+  margin-top:18px;font-size:12px;color:var(--ink-500);
+}
+.bip-legend .item{display:flex;align-items:center;gap:6px}
+
+.skill-controls{margin-bottom:24px}
+.skill-controls select{
+  width:100%;max-width:480px;
+  padding:14px 18px;border:1px solid var(--ink-300);
+  border-radius:12px;background:#fff;
+  font-size:15px;font-weight:500;color:var(--ink-900);
+  font-family:inherit;cursor:pointer;
+}
+.skill-controls select:focus{outline:none;border-color:var(--brand-primary);box-shadow:0 0 0 3px rgba(139,92,246,.1)}
+.skill-cards{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}
+.skill-card{
+  background:var(--paper);
+  border:1px solid var(--ink-200);
+  border-radius:var(--radius-md);
+  padding:20px;position:relative;
+  transition:transform .3s,box-shadow .3s;
+}
+.skill-card:hover{transform:translateY(-3px);box-shadow:var(--shadow-md)}
+.skill-card::before{
+  content:'';position:absolute;top:0;left:0;right:0;height:3px;
+  border-radius:var(--radius-md) var(--radius-md) 0 0;
+}
+.skill-card[data-lv="1"]::before{background:var(--brand-primary)}
+.skill-card[data-lv="2"]::before{background:var(--brand-accent)}
+.skill-card[data-lv="3"]::before{background:var(--brand-secondary)}
+.skill-card[data-lv="4"]::before{background:var(--brand-success)}
+.skill-card .lv-tag{
+  font-size:11px;font-weight:700;letter-spacing:.1em;
+  text-transform:uppercase;margin-bottom:8px;
+}
+.skill-card[data-lv="1"] .lv-tag{color:var(--brand-primary)}
+.skill-card[data-lv="2"] .lv-tag{color:var(--brand-accent)}
+.skill-card[data-lv="3"] .lv-tag{color:var(--brand-secondary)}
+.skill-card[data-lv="4"] .lv-tag{color:var(--brand-success)}
+.skill-card .lv-exp{font-size:12px;color:var(--ink-500);margin-bottom:12px}
+.skill-card .lv-title{font-size:14px;font-weight:700;color:var(--ink-900);margin-bottom:14px;line-height:1.35}
+.skill-pills{display:flex;flex-wrap:wrap;gap:6px}
+.skill-pill{
+  font-size:11px;padding:5px 10px;
+  border-radius:999px;
+  background:var(--ink-50);color:var(--ink-700);
+  font-weight:500;border:1px solid var(--ink-200);
+}
+
+.bubble-table{
+  width:100%;border-collapse:separate;border-spacing:0;
+  font-size:12px;table-layout:fixed;
+}
+.bubble-table th{
+  padding:10px 4px;font-size:11px;font-weight:600;
+  color:var(--ink-500);text-align:center;
+  border-bottom:1px solid var(--ink-200);
+}
+.bubble-table th.row{text-align:left;padding-left:8px;min-width:160px}
+.bubble-table td{
+  padding:0;height:54px;text-align:center;
+  vertical-align:middle;
+  border-bottom:1px solid var(--ink-100);
+}
+.bubble-table td.label{
+  text-align:left;padding-left:8px;
+  font-weight:600;font-size:12px;color:var(--ink-900);
+}
+.bubble-cell{position:relative;display:flex;align-items:center;justify-content:center;height:100%}
+.bubble{
+  border-radius:50%;
+  transition:transform .2s;
+  cursor:default;
+}
+.bubble:hover{transform:scale(1.15)}
+.bubble-tooltip{
+  position:fixed;z-index:1000;
+  background:var(--ink-900);color:#fff;
+  padding:10px 14px;border-radius:8px;
+  font-size:12px;line-height:1.4;
+  pointer-events:none;opacity:0;
+  transition:opacity .15s;
+  max-width:240px;box-shadow:0 8px 24px rgba(0,0,0,.18);
+}
+.bubble-tooltip.show{opacity:1}
+.bubble-legend{
+  display:flex;align-items:center;gap:18px;
+  margin-top:18px;font-size:11px;color:var(--ink-500);
+  flex-wrap:wrap;justify-content:center;
+}
+.bubble-legend .sample{display:inline-flex;align-items:center;gap:6px}
+.bubble-legend .sample .b{background:var(--ink-300);border-radius:50%;display:inline-block}
+
+.sun-wrap{
+  display:grid;grid-template-columns:1fr 360px;gap:24px;
+  align-items:start;
+}
+.sun-canvas{width:100%;height:520px}
+.sun-panel{
+  position:sticky;top:88px;
+  background:linear-gradient(135deg,#FAF5FF,#F0F9FF);
+  border:1px solid rgba(139,92,246,.2);
+  border-radius:var(--radius-md);
+  padding:24px;min-height:380px;
+}
+.sun-panel .back-btn{
+  display:none;
+  font-size:12px;color:var(--brand-primary);
+  background:none;border:1px solid var(--brand-primary);
+  padding:6px 12px;border-radius:6px;
+  cursor:pointer;margin-bottom:14px;
+  font-family:inherit;font-weight:600;
+}
+.sun-panel .back-btn.show{display:inline-block}
+.sun-panel .lv-tag{
+  font-size:11px;font-weight:700;letter-spacing:.1em;
+  text-transform:uppercase;color:var(--brand-primary);
+  margin-bottom:10px;
+}
+.sun-panel h5{font-size:22px;font-weight:700;color:var(--ink-900);margin-bottom:8px;line-height:1.25}
+.sun-panel .stat{
+  font-size:32px;font-weight:800;
+  background:linear-gradient(135deg,var(--brand-primary),var(--brand-accent));
+  -webkit-background-clip:text;background-clip:text;color:transparent;
+  letter-spacing:-.02em;line-height:1.1;margin-bottom:14px;
+}
+.sun-panel p{font-size:14px;color:var(--ink-700);line-height:1.55}
+
+.alert-grid{
+  display:grid;grid-template-columns:repeat(3,1fr);gap:18px;
+  margin:32px 0;
+}
+.alert-tile{
+  padding:22px;border-radius:var(--radius-md);
+  display:flex;gap:14px;align-items:flex-start;
+  border:1px solid;
+}
+.alert-tile .ico{
+  width:36px;height:36px;border-radius:10px;
+  display:flex;align-items:center;justify-content:center;
+  font-size:18px;font-weight:800;color:#fff;
+  flex-shrink:0;
+}
+.alert-tile.green{background:rgba(16,185,129,.06);border-color:rgba(16,185,129,.25)}
+.alert-tile.green .ico{background:var(--brand-success)}
+.alert-tile.orange{background:rgba(245,158,11,.06);border-color:rgba(245,158,11,.25)}
+.alert-tile.orange .ico{background:var(--brand-warm)}
+.alert-tile.red{background:rgba(239,68,68,.06);border-color:rgba(239,68,68,.25)}
+.alert-tile.red .ico{background:var(--brand-danger)}
+.alert-tile h5{font-size:15px;font-weight:700;color:var(--ink-900);margin-bottom:6px}
+.alert-tile p{font-size:13px;color:var(--ink-700);line-height:1.5}
+
+.rec-grid{
+  display:flex;flex-direction:column;gap:18px;
+  margin:48px 0;
+}
+.rec-item{
+  display:grid;grid-template-columns:80px 1fr;gap:24px;
+  background:var(--paper);
+  border:1px solid var(--ink-200);
+  border-radius:var(--radius-lg);
+  padding:32px 36px;
+  transition:transform .3s,box-shadow .3s;
+}
+.rec-item:hover{transform:translateY(-3px);box-shadow:var(--shadow-lg)}
+.rec-num{
+  font-family:'Noto Serif',serif;
+  font-size:60px;font-weight:600;font-style:italic;
+  background:linear-gradient(135deg,var(--brand-primary),var(--brand-accent));
+  -webkit-background-clip:text;background-clip:text;color:transparent;
+  line-height:1;letter-spacing:-.02em;
+}
+.rec-content h4{
+  font-family:'Noto Serif',serif;
+  font-size:22px;font-weight:600;
+  color:var(--ink-900);margin-bottom:10px;line-height:1.35;
+}
+.rec-content p{font-size:15px;color:var(--ink-700);line-height:1.6}
+
+.method-grid{
+  display:grid;grid-template-columns:repeat(2,1fr);gap:32px;
+  margin-top:32px;
+}
+.method-block h5{
+  font-size:13px;font-weight:700;
+  color:var(--brand-primary);text-transform:uppercase;
+  letter-spacing:.1em;margin-bottom:10px;
+}
+.method-block p{font-size:14px;color:var(--ink-700);line-height:1.55}
+
+footer{
+  padding:64px 32px;
+  background:linear-gradient(180deg,#FAFAFB 0%,#F4E8FF 100%);
+  border-top:1px solid var(--ink-200);
+  text-align:center;
+}
+footer .line1{
+  font-size:18px;font-weight:700;color:var(--ink-900);
+  margin-bottom:8px;
+}
+footer .line2{
+  font-size:13px;color:var(--ink-500);
+  margin-bottom:14px;letter-spacing:.04em;
+}
+footer .line3{
+  font-family:'Noto Serif',serif;
+  font-size:16px;font-style:italic;
+  background:linear-gradient(120deg,var(--brand-primary),var(--brand-accent));
+  -webkit-background-clip:text;background-clip:text;color:transparent;
+  font-weight:600;
+}
+
+@media (max-width:980px){
+  .hero-kpis,.kpi-row,.insight-grid,.alert-grid,.skill-cards{grid-template-columns:repeat(2,1fr)}
+  .donut-grid,.story-grid,.hm2-wrap,.sun-wrap,.method-grid{grid-template-columns:1fr}
+  .hm2-panel,.sun-panel{position:relative;top:0}
+  nav.topnav .pills{display:none}
+  .rec-item{grid-template-columns:1fr;gap:8px;padding:24px}
+}
+@media (max-width:640px){
+  .hero-kpis,.kpi-row,.insight-grid,.alert-grid,.skill-cards{grid-template-columns:1fr}
+  .wrap{padding:0 20px}
+  section{padding:64px 0}
+  .hero{padding:80px 20px 60px}
+}
+</style>
+</head>
+<body>
+
+<nav class="topnav">
+  <div class="inner">
+    <div class="brand">Vietnam Labor Market · 2025</div>
+    <div class="pills">
+      <a class="pill" href="#p01"><span class="num">01</span>Bức tranh</a>
+      <a class="pill" href="#p02"><span class="num">02</span>Ai chiếm?</a>
+      <a class="pill" href="#p03"><span class="num">03</span>40 năm</a>
+      <a class="pill" href="#p04"><span class="num">04</span>Mở cửa</a>
+      <a class="pill" href="#p05"><span class="num">05</span>Kỹ năng</a>
+      <a class="pill" href="#p06"><span class="num">06</span>Chứng chỉ</a>
+      <a class="pill" href="#p07"><span class="num">07</span>Hành trình</a>
+    </div>
+  </div>
+</nav>
+
+<header class="hero">
+  <div class="inner">
+    <div class="eyebrow"><span class="dot"></span>Fulbright × LinkedIn · 600K hồ sơ · 9/2025</div>
+    <h1>Thị trường lao động <span class="accent">tri thức Việt Nam</span><br>qua lăng kính LinkedIn</h1>
+    <p class="lead">5 tín hiệu mà người lao động 25–40 tuổi tại HCM/HN cần hiểu — trước khi cân nhắc chuyển ngành, nâng cấp kỹ năng, hoặc định vị lại sự nghiệp.</p>
+    <div class="hero-kpis">
+      <div class="hero-kpi"><div class="v">8,9M</div><div class="l">Thành viên LinkedIn VN</div></div>
+      <div class="hero-kpi"><div class="v">600K</div><div class="l">Hồ sơ phân tích</div></div>
+      <div class="hero-kpi"><div class="v">73%</div><div class="l">Thâm niên >5 năm</div></div>
+      <div class="hero-kpi"><div class="v">85%</div><div class="l">Trình độ đại học+</div></div>
+    </div>
+    <div class="hero-thesis">
+      40 năm đổi mới kinh tế đã tái định hình hoàn toàn thị trường lao động Việt Nam — LinkedIn tiết lộ 5 tín hiệu mà người lao động tri thức cần hiểu để không bị bỏ lại phía sau.
+    </div>
+    <div class="hero-audience"><strong>Primary audience:</strong> Lao động tri thức 25–40 tuổi tại HCM/HN — đang cân nhắc chuyển ngành, nâng cấp kỹ năng, hoặc định vị lại sự nghiệp.</div>
+  </div>
+</header>
+
+<section id="p01">
+  <div class="wrap">
+    <div class="section-tag"><span class="num">1</span>Bức tranh thị trường</div>
+    <h2 class="section-question">"Bạn đang đứng trong thị trường nào?"</h2>
+    <p class="section-purpose">Thiết lập context và giới hạn dữ liệu ngay từ đầu. Người đọc biết họ đang nhìn vào nhóm lao động nào trước khi đọc bất kỳ insight nào.</p>
+
+    <div class="kpi-row">
+      <div class="kpi-card"><div class="k">TP. Hồ Chí Minh</div><div class="v">59<span class="small">%</span></div></div>
+      <div class="kpi-card"><div class="k">Hà Nội</div><div class="v">23<span class="small">%</span></div></div>
+      <div class="kpi-card"><div class="k">Đại học trở lên</div><div class="v">85<span class="small">%</span></div></div>
+      <div class="kpi-card"><div class="k">Thâm niên >5 năm</div><div class="v">73<span class="small">%</span></div></div>
+    </div>
+
+    <div class="chart-card featured">
+      <div class="chart-head">
+        <h3 class="chart-title">Chân dung lao động LinkedIn tại Việt Nam</h3>
+        <p class="chart-sub">59% tại HCM · 23% tại HN · 85% đại học trở lên · 73% thâm niên trên 5 năm</p>
+      </div>
+      <div class="chart-body">
+        <div class="donut-grid">
+          <div class="donut-block">
+            <h4>Phân bổ địa lý</h4>
+            <div class="donut-canvas-wrap"><canvas id="chartGeo"></canvas></div>
+            <div class="donut-legend">
+              <div class="item"><span class="swatch" style="background:#8B5CF6"></span><span class="lbl">TP. Hồ Chí Minh</span><span class="val">59%</span></div>
+              <div class="item"><span class="swatch" style="background:#EC4899"></span><span class="lbl">Hà Nội</span><span class="val">23%</span></div>
+              <div class="item"><span class="swatch" style="background:#06B6D4"></span><span class="lbl">Tỉnh khác</span><span class="val">18%</span></div>
+            </div>
+          </div>
+          <div class="donut-block">
+            <h4>Phân bổ học vấn</h4>
+            <div class="donut-canvas-wrap"><canvas id="chartEdu"></canvas></div>
+            <div class="donut-legend">
+              <div class="item"><span class="swatch" style="background:#8B5CF6"></span><span class="lbl">Đại học/Kỹ sư</span><span class="val">75,2%</span></div>
+              <div class="item"><span class="swatch" style="background:#EC4899"></span><span class="lbl">Thạc sĩ</span><span class="val">9,8%</span></div>
+              <div class="item"><span class="swatch" style="background:#06B6D4"></span><span class="lbl">Tiến sĩ</span><span class="val">1,4%</span></div>
+              <div class="item"><span class="swatch" style="background:#94A3B8"></span><span class="lbl">Khác</span><span class="val">13,6%</span></div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="chart-caption">Nguồn: Fulbright School × LinkedIn Data (BrightData), tháng 9/2025. N=600.000 hồ sơ ẩn danh.</div>
+    </div>
+
+    <div class="callout warn">
+      <div class="icon">&#9888;</div>
+      <div class="txt">Đây là bức tranh của lao động tri thức thành thị — không đại diện 52 triệu lao động Việt Nam. Nếu bạn đang dùng LinkedIn để tìm việc, đây chính xác là nhóm bạn đang cạnh tranh.</div>
+    </div>
+
+    <div class="bridge">Đã biết thị trường này gồm ai — câu hỏi tiếp: ai đang chiếm phần lớn nhất trong đó?</div>
+  </div>
+</section>
+
+<section id="p02" class="alt">
+  <div class="wrap">
+    <div class="section-tag"><span class="num">2</span>Snapshot hiện tại</div>
+    <h2 class="section-question">"Ai đang chiếm thị trường lao động LinkedIn?"</h2>
+    <p class="section-purpose">Overview chart đầu tiên — reader thấy bức tranh hiện tại trước khi đi vào trend. Phải xem tổng quan trước, detail sau.</p>
+
+    <div class="chart-card featured">
+      <div class="chart-head">
+        <h3 class="chart-title">CNTT dẫn đầu với cách biệt lớn — Pháp luật đứng cuối bảng</h3>
+        <p class="chart-sub">% người dùng LinkedIn khai báo theo ngành · Năm 2025 · N=331.000+ hồ sơ</p>
+      </div>
+      <div class="chart-body" style="height:520px;position:relative"><canvas id="chartTop10"></canvas></div>
+      <div class="chart-caption">Tỷ lệ tính theo số người dùng trong ngành so với tổng mẫu phân tích 331.000+ hồ sơ.</div>
+    </div>
+
+    <div class="bridge">Snapshot hiện tại chưa kể hết câu chuyện. Câu hỏi quan trọng hơn: những con số này đang đi theo hướng nào trong 40 năm qua?</div>
+  </div>
+</section>
+
+<section id="p03">
+  <div class="wrap">
+    <div class="section-tag"><span class="num">3</span>40 năm dịch chuyển</div>
+    <h2 class="section-question">"Ngành nào đang lên, ngành nào đang chịu áp lực?"</h2>
+    <p class="section-purpose">Cho thấy đây là cấu trúc dài hạn, không phải trend ngắn hạn. Reader hiểu tại sao phải hành động ngay — thị trường đã dịch chuyển 40 năm, không phải mới xảy ra.</p>
+
+    <div class="chart-card">
+      <div class="chart-head">
+        <h3 class="chart-title">CNTT tăng 7 lần — bùng nổ đặc biệt sau 2010</h3>
+        <p class="chart-sub">% lao động mới gia nhập ngành mỗi năm · 1986–2025</p>
+      </div>
+      <div class="chart-body" style="height:380px"><canvas id="chartGrowing"></canvas></div>
+      <div class="chart-caption">Tỷ lệ tính theo số người dùng gia nhập ngành trong năm so với tổng thị trường cùng năm.</div>
+    </div>
+
+    <div class="chart-card">
+      <div class="chart-head">
+        <h3 class="chart-title">Pháp luật, Kế toán và Xây dựng — sụt giảm từ 2015, chưa phục hồi</h3>
+        <p class="chart-sub">% lao động mới gia nhập ngành mỗi năm · 1986–2025</p>
+      </div>
+      <div class="chart-body" style="height:380px"><canvas id="chartDecline"></canvas></div>
+      <div class="chart-caption">Sụt giảm phản ánh áp lực automation và sự dịch chuyển ưu tiên của người lao động trẻ.</div>
+    </div>
+
+    <div class="chart-card featured">
+      <div class="chart-head">
+        <h3 class="chart-title">Bức tranh tổng — ai tăng, ai giảm, ai đứng yên</h3>
+        <p class="chart-sub">Màu tím đậm = tỷ lệ cao · Màu nhạt = tỷ lệ thấp · Hover để xem giá trị</p>
+      </div>
+      <div class="chart-body"><div id="chartHM1" style="width:100%;height:480px"></div></div>
+      <div class="chart-caption">40 điểm dữ liệu mỗi ngành (1986–2025). Nguồn: Fulbright × LinkedIn, 2025. Dữ liệu chuẩn hóa bằng NLP.</div>
+    </div>
+
+    <div class="insight-grid">
+      <div class="insight-card accent">
+        <div class="badge">7&times;</div>
+        <h5>CNTT tăng 7 lần trong 40 năm</h5>
+        <p>Từ 5% (1986) lên 15% (2025). Bùng nổ sau 2010 trùng với làn sóng startup.</p>
+      </div>
+      <div class="insight-card">
+        <div class="badge">&darr;</div>
+        <h5>Pháp luật & Kế toán giảm liên tục từ 2015</h5>
+        <p>Không biến mất nhưng chịu áp lực tái định vị. Doanh nghiệp đòi hỏi thêm công nghệ + phân tích dữ liệu.</p>
+      </div>
+      <div class="insight-card">
+        <div class="badge">&rarr;</div>
+        <h5>Bán lẻ ổn định 30 năm, giảm nhẹ sau Covid</h5>
+        <p>Duy trì ~10% suốt 3 thập kỷ rồi giảm nhẹ từ 2020 — áp lực omnichannel và e-commerce.</p>
+      </div>
+    </div>
+
+    <div class="callout insight">
+      <div class="icon">&#128161;</div>
+      <div class="txt">Thị trường không đột ngột thay đổi — nó dịch chuyển từng năm trong 40 năm. Người nhìn ra tín hiệu sớm có lợi thế lớn hơn người giỏi hơn nhưng nhìn trễ hơn.</div>
+    </div>
+
+    <div class="bridge">Đã biết ngành nào đang lên/xuống. Câu hỏi tiếp: thị trường mở cửa vào lúc nào trong năm?</div>
+  </div>
+</section>
+
+<section id="p04" class="alt">
+  <div class="wrap">
+    <div class="section-tag"><span class="num">4</span>"Mùa" tuyển dụng</div>
+    <h2 class="section-question">"Khi nào thị trường mở cửa — và khi nào nên hành động?"</h2>
+    <p class="section-purpose">Chuyển từ "biết ngành gì" sang "biết làm gì và lúc nào" — insight trở thành hành động cụ thể. Overview trước, drill-down sau.</p>
+
+    <div class="chart-card">
+      <div class="chart-head">
+        <h3 class="chart-title">Thị trường cao điểm đầu năm và cuối năm — đáy sâu tháng 2 (Tết)</h3>
+        <p class="chart-sub">Chỉ số tuyển dụng tổng hợp theo tháng · Tất cả ngành gộp lại · Chuẩn hóa bình quân năm = 100</p>
+      </div>
+      <div class="chart-body" style="height:380px"><canvas id="chartSeason"></canvas></div>
+      <div class="chart-caption">Tháng 2 (Tết) là đáy sâu nhất mỗi năm. Tháng 11–12 và tháng 3 là cao điểm.</div>
+    </div>
+
+    <div class="chart-card featured">
+      <div class="chart-head">
+        <h3 class="chart-title">Mỗi ngành có nhịp tuyển dụng riêng — không phải ngành nào cũng "sau Tết"</h3>
+        <p class="chart-sub">Tím đậm = cao điểm · Xanh nhạt = thấp điểm · Click hàng để đọc diễn giải</p>
+      </div>
+      <div class="chart-body">
+        <div class="hm2-wrap">
+          <div>
+            <table class="hm2-table" id="hm2Table">
+              <thead>
+                <tr>
+                  <th class="row">Ngành / Tháng</th>
+                  <th>T1</th><th>T2</th><th>T3</th><th>T4</th><th>T5</th><th>T6</th>
+                  <th>T7</th><th>T8</th><th>T9</th><th>T10</th><th>T11</th><th>T12</th>
+                </tr>
+              </thead>
+              <tbody id="hm2Body"></tbody>
+            </table>
+            <div class="hm2-legend">
+              <span><span class="swatch" style="background:#7C3AED"></span>Rất cao</span>
+              <span><span class="swatch" style="background:#A78BFA"></span>Cao</span>
+              <span><span class="swatch" style="background:#DDD6FE"></span>Trên TB</span>
+              <span><span class="swatch" style="background:#F3E8FF"></span>Bình thường</span>
+              <span><span class="swatch" style="background:#BAE6FD"></span>Thấp điểm</span>
+            </div>
+          </div>
+          <div class="hm2-panel" id="hm2Panel">
+            <div class="panel-tag">Click một hàng</div>
+            <h5>Chọn ngành để xem diễn giải</h5>
+            <p class="reason">Mỗi ngành có một nhịp tuyển dụng riêng — phụ thuộc vào ngân sách, kiểm toán, và mùa sản xuất. Click vào tên ngành bên trái để xem cao điểm/thấp điểm và lời khuyên thời điểm nộp CV.</p>
+          </div>
+        </div>
+      </div>
+      <div class="chart-caption">Phương pháp: Tỷ lệ người bắt đầu công việc mới theo tháng/ngành, so sánh với bình quân ngành. 2010–2025.</div>
+    </div>
+
+    <div class="story-grid">
+      <div class="story-card">
+        <div class="when">CNTT & Marketing</div>
+        <h5>Cao điểm Q1 và Q3</h5>
+        <div class="action"><b>Actionable:</b> Nộp CV tháng 11–12 — ít cạnh tranh, nhà tuyển dụng đang lên kế hoạch headcount năm tới.</div>
+      </div>
+      <div class="story-card">
+        <div class="when">Tài chính & Kế toán</div>
+        <h5>Cao điểm Q4 theo chu kỳ kiểm toán</h5>
+        <div class="action"><b>Actionable:</b> Mỗi ngành có "pipeline" riêng — hiểu nhịp này giúp ứng viên chủ động hơn.</div>
+      </div>
+    </div>
+
+    <div class="bridge">Biết khi nào mở cửa là chưa đủ. Cần trang bị gì để bước vào và để tiến lên?</div>
+  </div>
+</section>
+
+<section id="p05">
+  <div class="wrap">
+    <div class="section-tag"><span class="num">5</span>Vốn kỹ năng</div>
+    <h2 class="section-question">"Kỹ năng nào thực sự quan trọng — ở từng giai đoạn sự nghiệp?"</h2>
+    <p class="section-purpose">Bản đồ cá nhân — reader nhìn vào và thấy mình đang ở đâu, cần gì tiếp theo. Overview (mạng lưới) trước, detail (lookup) sau.</p>
+
+    <div class="chart-card featured">
+      <div class="chart-head">
+        <h3 class="chart-title">Kỹ năng số là điểm giao thoa của mọi ngành — đã là baseline entry requirement</h3>
+        <p class="chart-sub">Cột trái = Ngành (hình chữ nhật màu) · Cột phải = Kỹ năng (hình chữ nhật) · Đường nối dày = liên kết mạnh</p>
+      </div>
+      <div class="chart-body">
+        <div class="bip-controls">
+          <label for="bipFilter">Lọc theo ngành:</label>
+          <select id="bipFilter">
+            <option value="all">Tất cả ngành</option>
+          </select>
+        </div>
+        <svg class="bipartite-svg" id="bipSVG" viewBox="0 0 900 580" preserveAspectRatio="xMidYMid meet"></svg>
+        <div class="bip-legend">
+          <span class="item"><span style="display:inline-block;width:14px;height:14px;background:#8B5CF6;border-radius:3px"></span>Ngành</span>
+          <span class="item"><span style="display:inline-block;width:14px;height:14px;background:#F3E8FF;border:1px solid #8B5CF6;border-radius:3px"></span>Kỹ năng</span>
+          <span class="item"><span style="display:inline-block;width:24px;height:3px;background:#8B5CF6"></span>Liên kết mạnh</span>
+          <span class="item"><span style="display:inline-block;width:24px;height:1px;background:#8B5CF6;opacity:.5"></span>Liên kết yếu</span>
+        </div>
+      </div>
+      <div class="chart-caption">Theo Talentnet: kỹ năng số là top 3 yêu cầu đầu vào ở hầu hết ngành trong 3 năm gần đây.</div>
+    </div>
+
+    <div class="chart-card">
+      <div class="chart-head">
+        <h3 class="chart-title">Từng ngành có lộ trình kỹ năng 4 cấp rõ ràng — bạn đang ở đâu?</h3>
+        <p class="chart-sub">Chọn ngành để xem kỹ năng điển hình theo từng cấp độ thâm niên · 32 ngành nghề</p>
+      </div>
+      <div class="chart-body">
+        <div class="skill-controls">
+          <select id="skillIndustry"></select>
+        </div>
+        <div class="skill-cards" id="skillCards"></div>
+      </div>
+      <div class="chart-caption">Cấp độ dựa trên phân cụm HDBSCAN theo mức hội tụ kỹ năng. Kinh nghiệm là trung vị của nhóm. Nguồn: Fulbright × LinkedIn, 2025.</div>
+    </div>
+
+    <div class="bridge">Biết kỹ năng cần có là chưa đủ. Chứng minh năng lực đó với nhà tuyển dụng bằng cách nào?</div>
+  </div>
+</section>
+
+<section id="p06" class="alt">
+  <div class="wrap">
+    <div class="section-tag"><span class="num">6</span>Cuộc đua chứng chỉ</div>
+    <h2 class="section-question">"Người lao động đang học gì — và học vào lúc nào?"</h2>
+    <p class="section-purpose">Hành vi thực tế của 600.000 người — không phải lý thuyết. Rút ra pattern đáng ngạc nhiên từ data.</p>
+
+    <div class="chart-card">
+      <div class="chart-head">
+        <h3 class="chart-title">Kỹ năng số cơ bản là chứng chỉ phổ biến nhất — xuất hiện ở tất cả 10 ngành</h3>
+        <p class="chart-sub">Kích thước bong bóng = mức độ phổ biến · Hover để xem diễn giải · Kỹ năng mềm ít được cập nhật nhất</p>
+      </div>
+      <div class="chart-body">
+        <table class="bubble-table" id="bubbleTable">
+          <thead><tr id="bubbleHead"></tr></thead>
+          <tbody id="bubbleBody"></tbody>
+        </table>
+        <div class="bubble-legend">
+          <span class="sample"><span class="b" style="width:12px;height:12px"></span>ít</span>
+          <span class="sample"><span class="b" style="width:24px;height:24px"></span>phổ biến</span>
+          <span class="sample"><span class="b" style="width:36px;height:36px"></span>rất phổ biến</span>
+        </div>
+      </div>
+      <div class="chart-caption">Tỷ lệ tính theo số người cập nhật chứng chỉ so với tổng người dùng trong ngành. Nguồn: Fulbright × LinkedIn, 2025.</div>
+    </div>
+
+    <div class="chart-card featured">
+      <div class="chart-head">
+        <h3 class="chart-title">Covid-19 tạo ra đỉnh học tập lớn nhất lịch sử — tháng 9/2021</h3>
+        <p class="chart-sub">Số lượt cập nhật chứng chỉ đầu tiên theo tháng · Đỉnh T9/2021 (đỉnh giãn cách TP HCM) · Đáy T2 hàng năm (Tết)</p>
+      </div>
+      <div class="chart-body" style="height:420px"><canvas id="chartCert"></canvas></div>
+      <div class="chart-caption">Số lượt tuyệt đối có thể phản ánh một phần tăng trưởng người dùng LinkedIn, không chỉ là thay đổi hành vi học tập.</div>
+    </div>
+
+    <div class="insight-grid">
+      <div class="insight-card accent">
+        <div class="badge">!</div>
+        <h5>Covid là cú hích học tập mạnh nhất lịch sử</h5>
+        <p>T7–T11/2021: đỉnh cập nhật chứng chỉ. Không cần chờ khủng hoảng để hành động.</p>
+      </div>
+      <div class="insight-card">
+        <div class="badge">&equiv;</div>
+        <h5>Tài chính + Pháp luật + Bán lẻ: cùng bộ chứng chỉ</h5>
+        <p>3 ngành có cơ cấu chứng chỉ gần như giống hệt — đang hội tụ về cùng 1 nhu cầu kỹ năng số.</p>
+      </div>
+      <div class="insight-card">
+        <div class="badge">&empty;</div>
+        <h5>Kỹ năng mềm ít được cập nhật nhất dù quan trọng</h5>
+        <p>Người lao động ưu tiên kỹ năng kỹ thuật có thể chứng minh được — kỹ năng mềm khó đo lường.</p>
+      </div>
+    </div>
+
+    <div class="callout warn">
+      <div class="icon">&#9888;</div>
+      <div class="txt">Chứng chỉ là tín hiệu nhanh — nhưng chạy theo chứng chỉ ngắn hạn mà bỏ qua nền tảng chuyên môn là rủi ro dài hạn. Nhà tuyển dụng đánh giá cao nhất: khả năng thực thi, không phải danh sách chứng chỉ.</div>
+    </div>
+
+    <div class="bridge">Biết người ta học gì rồi. Vậy người ta đã đi con đường nào từ ngành học đến ngành nghề hiện tại?</div>
+  </div>
+</section>
+
+<section id="p07">
+  <div class="wrap">
+    <div class="section-tag"><span class="num">7</span>Hành trình sự nghiệp</div>
+    <h2 class="section-question">"Người khác đã đi như thế nào — bạn đang ở đâu trên bản đồ đó?"</h2>
+    <p class="section-purpose">Phần duy nhất trong report cho thấy hành trình thay vì snapshot. Reader tự đặt mình vào bản đồ.</p>
+
+    <div class="chart-card featured">
+      <div class="chart-head">
+        <h3 class="chart-title">Kỹ thuật &rarr; CNTT là dịch chuyển phổ biến nhất — Pháp luật rời ngành nhiều nhất</h3>
+        <p class="chart-sub">Vòng 1 = Ngành học · Vòng 2 = Nghề đầu tiên · Vòng 3 = Nghề hiện tại · Nhấn vào vòng 1 để drill-down</p>
+      </div>
+      <div class="chart-body">
+        <div class="sun-wrap">
+          <div id="chartSunburst" class="sun-canvas"></div>
+          <div class="sun-panel" id="sunPanel">
+            <button class="back-btn" id="sunBack">&larr; Quay lại tổng quan</button>
+            <div class="lv-tag" id="sunTag">Tổng mẫu</div>
+            <h5 id="sunTitle">44.000 hồ sơ — 7 ngành học chính</h5>
+            <div class="stat" id="sunStat">100%</div>
+            <p id="sunDesc">Phân tích lộ trình từ ngành học &rarr; nghề đầu tiên &rarr; nghề hiện tại của 44.000 hồ sơ có đủ 3 thông tin. Click vào vòng 1 (ngành học) để drill-down vào lộ trình chi tiết của từng ngành.</p>
+          </div>
+        </div>
+      </div>
+      <div class="chart-caption">Người thiếu ít nhất 1 trong 3 thông tin được loại bỏ. Nguồn: Fulbright × LinkedIn, 2025.</div>
+    </div>
+
+    <div class="alert-grid">
+      <div class="alert-tile green">
+        <div class="ico">&check;</div>
+        <div><h5>Kinh tế &rarr; Tài chính/NH</h5><p>Thẳng nhất — ít chuyển dịch nhất trong top 10.</p></div>
+      </div>
+      <div class="alert-tile orange">
+        <div class="ico">&rarr;</div>
+        <div><h5>Kỹ thuật &rarr; CNTT</h5><p>Phổ biến nhất — nhiều kỹ sư chuyển sau 1–3 năm qua chứng chỉ lập trình.</p></div>
+      </div>
+      <div class="alert-tile red">
+        <div class="ico">!</div>
+        <div><h5>Pháp luật: rời ngành cao nhất</h5><p>Chuyển sang HR, Compliance hoặc Business Dev.</p></div>
+      </div>
+    </div>
+
+    <div class="callout insight">
+      <div class="icon">&#128161;</div>
+      <div class="txt">Ngành học không quyết định số phận. Người chuyển ngành thành công đều chuẩn bị kỹ năng cầu nối TRƯỚC khi chuyển — không phải sau.</div>
+    </div>
+  </div>
+</section>
+
+<section id="conclusion" class="alt">
+  <div class="wrap">
+    <div class="section-tag"><span class="num">&infin;</span>Vậy thì sao?</div>
+    <h2 class="section-question">"3 điều bạn nên làm khác đi sau khi đọc report này"</h2>
+    <p class="section-purpose">Forward-looking hoàn toàn — không recap, không summary. Chỉ implications cho lao động tri thức 25–40 tuổi.</p>
+
+    <div class="rec-grid">
+      <div class="rec-item">
+        <div class="rec-num">01</div>
+        <div class="rec-content">
+          <h4>Đọc nhịp tuyển dụng của ngành mình — ứng tuyển đúng timing, không theo cảm tính</h4>
+          <p>Mỗi ngành có chu kỳ riêng phụ thuộc vào ngân sách, kiểm toán, sản xuất. Biết nhịp này giúp bạn nộp hồ sơ đúng lúc và dịch chuyển đúng nhịp thị trường thay vì chờ theo cảm tính.</p>
+        </div>
+      </div>
+      <div class="rec-item">
+        <div class="rec-num">02</div>
+        <div class="rec-content">
+          <h4>Đầu tư nền tảng chuyên môn trước chứng chỉ ngắn hạn</h4>
+          <p>Thị trường thay đổi nhanh hơn bất kỳ chứng chỉ nào. Nền tảng vững mới là thứ giúp bạn thích nghi dài hạn. Đừng chạy đua chứng chỉ mà bỏ qua depth.</p>
+        </div>
+      </div>
+      <div class="rec-item">
+        <div class="rec-num">03</div>
+        <div class="rec-content">
+          <h4>Chuẩn bị kỹ năng cầu nối TRƯỚC khi chuyển ngành — không phải sau</h4>
+          <p>44.000 hồ sơ cho thấy: người chuyển ngành thành công đều chuẩn bị trước khi nhảy. Kỹ thuật &rarr; CNTT thường mất 1–2 năm học lập trình trong khi vẫn làm kỹ sư. Đừng đợi đến khi bị ép mới bắt đầu.</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="callout danger">
+      <div class="icon">&#9889;</div>
+      <div class="txt">AI không đơn thuần thay thế việc làm — nó đang tái thiết kế chúng. Thị trường đang chuyển từ logic "học một lần - làm cả đời" sang "liên tục cập nhật - liên tục tái định vị". Đây không phải lựa chọn — đây là điều kiện để tồn tại trong thị trường lao động thập niên tới.</div>
+    </div>
+  </div>
+</section>
+
+<section id="method">
+  <div class="wrap">
+    <div class="section-tag"><span class="num">+</span>Dữ liệu & Phương pháp</div>
+    <div class="method-grid">
+      <div class="method-block">
+        <h5>Nghiên cứu</h5>
+        <p>"Understanding the labour market in Vietnam: Evidence from LinkedIn Data" — Fulbright School of Public Policy and Management.</p>
+      </div>
+      <div class="method-block">
+        <h5>Dữ liệu</h5>
+        <p>BrightData · 1,9M hồ sơ công khai &rarr; phân tích 600.000 hồ sơ có thông tin việc làm (tháng 9/2025).</p>
+      </div>
+      <div class="method-block">
+        <h5>Phương pháp cốt lõi</h5>
+        <p>NLP với vector embedding + cosine similarity + phân cụm HDBSCAN.</p>
+      </div>
+      <div class="method-block">
+        <h5>Giới hạn & Bảo mật</h5>
+        <p>Dữ liệu phản ánh lao động tri thức thành thị — cần thận trọng khi khái quát hóa cho toàn bộ 52 triệu lao động VN. Độ nhiễu ~10%. Toàn bộ hồ sơ đã được phi định danh trước khi xử lý.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="line1">Ny Huynh · Vietnam</div>
+  <div class="line2">BI Analyst · AI Solutions · BI AI Operations System</div>
+  <div class="line3">see the data · see the future</div>
+</footer>
+
+<div class="bubble-tooltip" id="bubbleTip"></div>
+
+<script>
+const COLORS = {
+  primary:'#8B5CF6', accent:'#EC4899', secondary:'#06B6D4',
+  warm:'#F59E0B', success:'#10B981', danger:'#EF4444', indigo:'#6366F1',
+  ink900:'#0F172A', ink700:'#334155', ink500:'#64748B',
+  ink300:'#CBD5E1', ink200:'#E2E8F0', ink100:'#F1F5F9'
+};
+Chart.defaults.font.family = "'Inter',sans-serif";
+Chart.defaults.color = COLORS.ink700;
+Chart.defaults.plugins.legend.labels.font = {size:12,weight:'500'};
+
+function makeDonut(canvasId, data, colors){
+  const ctx = document.getElementById(canvasId).getContext('2d');
+  return new Chart(ctx, {
+    type:'doughnut',
+    data:{ labels:data.map(d=>d.label), datasets:[{
+      data:data.map(d=>d.value), backgroundColor:colors,
+      borderColor:'#fff', borderWidth:3, hoverOffset:8
+    }]},
+    options:{
+      responsive:true, maintainAspectRatio:false, cutout:'68%',
+      plugins:{
+        legend:{display:false},
+        tooltip:{
+          backgroundColor:COLORS.ink900, titleFont:{size:13,weight:'600'},
+          bodyFont:{size:13}, padding:12, cornerRadius:8,
+          callbacks:{ label:(c)=>` ${c.parsed}%` }
+        }
+      }
+    }
+  });
+}
+makeDonut('chartGeo',
+  [{label:'TP. Hồ Chí Minh',value:59},{label:'Hà Nội',value:23},{label:'Tỉnh khác',value:18}],
+  ['#8B5CF6','#EC4899','#06B6D4']
+);
+makeDonut('chartEdu',
+  [{label:'Đại học/Kỹ sư',value:75.2},{label:'Thạc sĩ',value:9.8},{label:'Tiến sĩ',value:1.4},{label:'Khác',value:13.6}],
+  ['#8B5CF6','#EC4899','#06B6D4','#94A3B8']
+);
+
+(function(){
+  const data = [
+    {l:'Lập trình & CNTT', v:18.5},
+    {l:'Sản xuất & Kỹ thuật', v:14.0},
+    {l:'Sales & Bán hàng', v:9.7},
+    {l:'Phát triển KD', v:9.3},
+    {l:'Quản lý điều hành', v:9.2},
+    {l:'Quảng cáo & Marketing', v:6.1},
+    {l:'Nhân sự (HR)', v:5.9},
+    {l:'Tài chính & BH', v:5.2},
+    {l:'Giáo dục', v:4.3},
+    {l:'Pháp luật & KT', v:2.8},
+  ];
+  const colors = ['#8B5CF6','#9D4FDF','#B048D6','#C242CC','#D43BC2','#E134B7','#EC4899','#EE5DA5','#EF72B0','#F087BC'];
+  const ctx = document.getElementById('chartTop10').getContext('2d');
+  new Chart(ctx, {
+    type:'bar',
+    data:{
+      labels:data.map(d=>d.l),
+      datasets:[{
+        data:data.map(d=>d.v),
+        backgroundColor:colors,
+        borderRadius:8, borderSkipped:false, barThickness:24
+      }]
+    },
+    options:{
+      indexAxis:'y', responsive:true, maintainAspectRatio:false,
+      plugins:{
+        legend:{display:false},
+        tooltip:{ callbacks:{ label:c=>` ${c.parsed.x}%` } },
+        annotation:{
+          annotations:{
+            avgLine:{
+              type:'line', xMin:8.4, xMax:8.4,
+              borderColor:'rgba(15,23,42,0.25)', borderWidth:1, borderDash:[4,4],
+              label:{ display:true, content:'TB 8,4%', position:'end', backgroundColor:'rgba(15,23,42,0.8)', color:'#fff', font:{size:10}, padding:4 }
+            }
+          }
+        }
+      },
+      scales:{
+        x:{ beginAtZero:true, ticks:{ callback:v=>v+'%' }, grid:{color:COLORS.ink100} },
+        y:{ grid:{display:false}, ticks:{font:{size:13,weight:'600'}} }
+      },
+      animation:{duration:900}
+    },
+    plugins:[{
+      id:'dataLabels',
+      afterDatasetsDraw(chart){
+        const ctx = chart.ctx;
+        chart.data.datasets[0].data.forEach((v,i)=>{
+          const meta = chart.getDatasetMeta(0).data[i];
+          ctx.save();
+          ctx.fillStyle = '#0F172A';
+          ctx.font = '700 13px Inter';
+          ctx.textBaseline = 'middle';
+          ctx.fillText(v+'%', meta.x + 8, meta.y);
+          ctx.restore();
+        });
+      }
+    }]
+  });
+})();
+
+(function(){
+  const years = [1986,1990,1995,2000,2005,2010,2015,2020,2025];
+  const ctx = document.getElementById('chartGrowing').getContext('2d');
+  new Chart(ctx, {
+    type:'line',
+    data:{
+      labels:years,
+      datasets:[
+        { label:'Lập trình & CNTT', data:[5,6,7.1,8.6,9.6,11.2,12.4,13.6,15.0],
+          borderColor:'#8B5CF6', backgroundColor:'rgba(139,92,246,0.12)',
+          tension:.35, borderWidth:3, pointRadius:4, pointBackgroundColor:'#8B5CF6', fill:false },
+        { label:'Quảng cáo & Marketing', data:[4.1,4.3,5.1,5.8,6.3,7.1,7.4,8.1,8.4],
+          borderColor:'#EC4899', backgroundColor:'rgba(236,72,153,0.12)',
+          tension:.35, borderWidth:3, pointRadius:4, pointBackgroundColor:'#EC4899', fill:false },
+        { label:'Dịch vụ TT', data:[3.2,3.5,4.3,4.9,5.3,5.8,6.9,7.2,8.0],
+          borderColor:'#06B6D4', backgroundColor:'rgba(6,182,212,0.12)',
+          tension:.35, borderWidth:3, pointRadius:4, pointBackgroundColor:'#06B6D4', fill:false }
+      ]
+    },
+    options:{
+      responsive:true, maintainAspectRatio:false,
+      plugins:{
+        legend:{position:'bottom', labels:{padding:18,usePointStyle:true,pointStyle:'circle'}},
+        tooltip:{ callbacks:{ label:c=>`${c.dataset.label}: ${c.parsed.y}%` } },
+        annotation:{
+          annotations:{
+            line2010:{
+              type:'line', scaleID:'x', value:5,
+              borderColor:'rgba(139,92,246,0.6)', borderWidth:2, borderDash:[6,3],
+              label:{ display:true, content:'Bùng nổ sau 2010', position:'start',
+                backgroundColor:'rgba(139,92,246,0.95)', color:'#fff',
+                font:{size:11,weight:'600'}, padding:6, borderRadius:4 }
+            }
+          }
+        }
+      },
+      scales:{
+        x:{grid:{display:false}},
+        y:{beginAtZero:true,ticks:{callback:v=>v+'%'},grid:{color:COLORS.ink100}}
+      }
+    }
+  });
+})();
+
+(function(){
+  const years = [1986,1990,1995,2000,2005,2010,2015,2020,2025];
+  const ctx = document.getElementById('chartDecline').getContext('2d');
+  new Chart(ctx, {
+    type:'line',
+    data:{
+      labels:years,
+      datasets:[
+        { label:'Pháp luật', data:[7.8,8.1,7.9,8.1,8.0,8.0,6.2,4.5,2.9],
+          borderColor:'#EF4444', backgroundColor:'rgba(239,68,68,0.12)',
+          tension:.35, borderWidth:3, pointRadius:4, pointBackgroundColor:'#EF4444', fill:false },
+        { label:'Kế toán', data:[7.5,8.3,8.9,9.2,8.4,7.8,7.1,6.3,5.2],
+          borderColor:'#F59E0B', backgroundColor:'rgba(245,158,11,0.12)',
+          tension:.35, borderWidth:3, pointRadius:4, pointBackgroundColor:'#F59E0B', fill:false },
+        { label:'Xây dựng', data:[8.0,8.0,8.1,8.5,8.6,8.6,7.1,6.0,5.0],
+          borderColor:'#6366F1', backgroundColor:'rgba(99,102,241,0.12)',
+          tension:.35, borderWidth:3, pointRadius:4, pointBackgroundColor:'#6366F1', fill:false }
+      ]
+    },
+    options:{
+      responsive:true, maintainAspectRatio:false,
+      plugins:{
+        legend:{position:'bottom', labels:{padding:18,usePointStyle:true,pointStyle:'circle'}},
+        tooltip:{ callbacks:{ label:c=>`${c.dataset.label}: ${c.parsed.y}%` } },
+        annotation:{
+          annotations:{
+            line2015:{
+              type:'line', scaleID:'x', value:6,
+              borderColor:'rgba(239,68,68,0.6)', borderWidth:2, borderDash:[6,3],
+              label:{ display:true, content:'Giảm nhanh từ 2015', position:'start',
+                backgroundColor:'rgba(239,68,68,0.95)', color:'#fff',
+                font:{size:11,weight:'600'}, padding:6, borderRadius:4 }
+            }
+          }
+        }
+      },
+      scales:{
+        x:{grid:{display:false}},
+        y:{beginAtZero:true,ticks:{callback:v=>v+'%'},grid:{color:COLORS.ink100}}
+      }
+    }
+  });
+})();
+
+(function(){
+  const ANCHOR_YEARS = [1986,1990,1995,2000,2005,2010,2015,2020,2025];
+  const ANCHOR_DATA = [
+    [5.0,4.1,11,7,7.65,3.2,8.0,5,9,12],
+    [6.0,4.3,11,7,8.20,3.5,8.0,5,9,11],
+    [7.1,5.1,11,8,8.40,4.3,8.1,6,9,11],
+    [8.6,5.8,10,8,8.65,4.9,8.5,6,9,10],
+    [9.6,6.3,10,8,8.20,5.3,8.6,7,9,10],
+    [11.2,7.1,10,8,7.90,5.8,8.6,7,9,9],
+    [12.4,7.4,10,7,6.65,6.9,7.1,8,8,9],
+    [13.6,8.1,9.5,6,5.40,7.2,6.0,8,8,8],
+    [15.0,8.4,9,6,4.05,8.0,5.0,8,8,7]
+  ];
+  const INDUSTRIES = ['CNTT','Marketing','Bán lẻ','Tài chính','Pháp luật','DV Thông tin','Xây dựng','Y tế','Giáo dục','Sản xuất'];
+  const YEARS = [], DATA = [];
+  for(let y=1986;y<=2025;y++){
+    YEARS.push(y);
+    let seg = ANCHOR_YEARS.length-2;
+    for(let i=0;i<ANCHOR_YEARS.length-1;i++){ if(y<=ANCHOR_YEARS[i+1]){seg=i;break;} }
+    const t = (y-ANCHOR_YEARS[seg])/(ANCHOR_YEARS[seg+1]-ANCHOR_YEARS[seg]);
+    const row = ANCHOR_DATA[seg].map((v,k)=>Math.round((v+t*(ANCHOR_DATA[seg+1][k]-v))*10)/10);
+    INDUSTRIES.forEach((_,iIdx)=>{ DATA.push([YEARS.length-1, iIdx, row[iIdx]]); });
+  }
+  const yearLabels = YEARS.map((y,i)=> (i%5===0||i===YEARS.length-1) ? String(y) : '');
+  const chart = echarts.init(document.getElementById('chartHM1'));
+  chart.setOption({
+    tooltip:{
+      formatter:(p)=>`<b>${INDUSTRIES[p.value[1]]}</b><br>Năm ${YEARS[p.value[0]]}: <b>${p.value[2]}%</b>`,
+      backgroundColor:'rgba(15,23,42,0.95)', textStyle:{color:'#fff',fontSize:12}, borderWidth:0
+    },
+    grid:{ left:120, right:30, top:30, bottom:60 },
+    xAxis:{
+      type:'category', data:yearLabels, splitArea:{show:false},
+      axisLabel:{fontSize:10,color:'#64748B'}, axisLine:{show:false}, axisTick:{show:false}
+    },
+    yAxis:{
+      type:'category', data:INDUSTRIES, splitArea:{show:false},
+      axisLabel:{fontSize:11,color:'#334155',fontWeight:500}, axisLine:{show:false}, axisTick:{show:false}
+    },
+    visualMap:{
+      min:2, max:16, calculable:true, orient:'horizontal',
+      left:'center', bottom:5, itemWidth:14, itemHeight:160,
+      inRange:{ color:['#F3E8FF','#DDD6FE','#C4B5FD','#A78BFA','#8B5CF6','#7C3AED','#6D28D9'] },
+      textStyle:{fontSize:10,color:'#64748B'},
+      text:['Cao','Thấp']
+    },
+    series:[{
+      name:'%', type:'heatmap', data:DATA,
+      itemStyle:{borderColor:'#fff',borderWidth:1},
+      emphasis:{ itemStyle:{shadowBlur:10,shadowColor:'rgba(139,92,246,0.5)',borderColor:'#7C3AED',borderWidth:2} }
+    }]
+  });
+  window.addEventListener('resize',()=>chart.resize());
+})();
+
+(function(){
+  const months = ['T1','T2','T3','T4','T5','T6','T7','T8','T9','T10','T11','T12'];
+  const data = [88,62,105,98,90,82,75,80,95,108,115,102];
+  const colors = data.map(v => v>=105?'#7C3AED' : v>=88?'#A78BFA' : '#CBD5E1');
+  const ctx = document.getElementById('chartSeason').getContext('2d');
+  new Chart(ctx, {
+    type:'bar',
+    data:{ labels:months, datasets:[{ data, backgroundColor:colors, borderRadius:8, borderSkipped:false }] },
+    options:{
+      responsive:true, maintainAspectRatio:false,
+      plugins:{
+        legend:{display:false},
+        tooltip:{ callbacks:{ label:c=>`Chỉ số: ${c.parsed.y}` } },
+        annotation:{
+          annotations:{
+            tetBox:{
+              type:'box', xMin:0.5, xMax:1.5,
+              backgroundColor:'rgba(239,68,68,0.06)', borderColor:'rgba(239,68,68,0.3)', borderWidth:1,
+              label:{ display:true, content:'Tết — đáy', position:{x:'center',y:'start'},
+                color:'#EF4444', backgroundColor:'rgba(255,255,255,0.95)',
+                font:{size:11,weight:'700'}, padding:5, borderRadius:4, yAdjust:8 }
+            },
+            peakBox:{
+              type:'box', xMin:8.5, xMax:10.5,
+              backgroundColor:'rgba(139,92,246,0.06)', borderColor:'rgba(139,92,246,0.3)', borderWidth:1,
+              label:{ display:true, content:'Cao điểm cuối năm', position:{x:'center',y:'start'},
+                color:'#8B5CF6', backgroundColor:'rgba(255,255,255,0.95)',
+                font:{size:11,weight:'700'}, padding:5, borderRadius:4, yAdjust:8 }
+            },
+            avgLine:{
+              type:'line', yMin:100, yMax:100,
+              borderColor:'rgba(15,23,42,0.3)', borderWidth:1, borderDash:[4,4],
+              label:{display:true,content:'TB = 100',position:'end',backgroundColor:'rgba(15,23,42,0.8)',color:'#fff',font:{size:10},padding:4}
+            }
+          }
+        }
+      },
+      scales:{
+        x:{grid:{display:false}},
+        y:{beginAtZero:true,grid:{color:COLORS.ink100}}
+      }
+    },
+    plugins:[{
+      id:'dataLabels',
+      afterDatasetsDraw(chart){
+        const ctx = chart.ctx;
+        chart.data.datasets[0].data.forEach((v,i)=>{
+          const meta = chart.getDatasetMeta(0).data[i];
+          ctx.save();
+          ctx.fillStyle = '#0F172A';
+          ctx.font = '600 11px Inter';
+          ctx.textAlign = 'center';
+          ctx.fillText(v, meta.x, meta.y - 6);
+          ctx.restore();
+        });
+      }
+    }]
+  });
+})();
+
+const HM2_INDUSTRIES = ['CNTT','Marketing','Bán lẻ','Tài chính','Pháp luật','DV Thông tin','Xây dựng','Y tế','Giáo dục','Sản xuất'];
+const HM2_DATA = {
+  'CNTT':         [2,-1, 3, 1, 1, 0, 0, 1, 2, 1, 2, 1],
+  'Marketing':    [2,-1, 3, 2, 1, 0, 0, 0, 1, 1, 1, 1],
+  'Bán lẻ':       [1,-1, 1, 0, 0, 0, 1, 1, 1, 2, 3, 2],
+  'Tài chính':    [1,-1, 0, 0, 0, 1, 1, 2, 1, 2, 3, 2],
+  'Pháp luật':    [1,-1, 0, 0, 0, 1, 1, 2, 1, 2, 3, 2],
+  'DV Thông tin': [2,-1, 2, 1, 1, 2, 0, 0, 1, 1, 2, 1],
+  'Xây dựng':     [0,-1, 1, 2, 3, 3, 2, 2, 1, 0, 0, 0],
+  'Y tế':         [1,-1, 3, 1, 0, 0, 1, 1, 3, 1, 1, 1],
+  'Giáo dục':     [0,-1, 0, 1, 3, 3, 2, 2, 1, 0, 0, 0],
+  'Sản xuất':     [1,-1, 1, 2, 2, 2, 2, 2, 1, 1, 0, 0]
+};
+const HM2_EXPLAIN = {
+  'CNTT':{title:'Lập trình & CNTT', pattern:'Cao điểm Q1 (T3) và Q3 (T9) — đáy T2 (Tết)', reason:'Chu kỳ headcount đầu năm và giữa năm theo kế hoạch ngân sách.', action:'Nộp CV <b>tháng 11–12</b>: nhà tuyển dụng đang lên kế hoạch headcount năm tới, ít cạnh tranh hơn.'},
+  'Marketing':{title:'Quảng cáo & Marketing', pattern:'Đỉnh Q1 (T3–T4) — đáy T2', reason:'Chu kỳ planning campaign đầu năm sau khi ngân sách được duyệt.', action:'Nộp CV <b>tháng 3–4</b> để bắt kịp campaign hè và Q3.'},
+  'Bán lẻ':{title:'Bán lẻ', pattern:'Cao điểm Q4 (T10–T12)', reason:'Mùa mua sắm cuối năm — Black Friday, Tết, quà cuối năm cần thêm headcount.', action:'Nộp CV <b>tháng 9–10</b> để đón mùa cao điểm.'},
+  'Tài chính':{title:'Tài chính & BH', pattern:'Đỉnh Q4 theo chu kỳ kiểm toán + đóng sổ năm', reason:'Closing năm tài chính cần thêm nhân lực kế toán/kiểm toán/phân tích.', action:'Nộp CV <b>tháng 8–9</b>: phỏng vấn T9–T10, vào việc T11.'},
+  'Pháp luật':{title:'Pháp luật & KT', pattern:'Cao cuối năm — chốt hợp đồng, kiểm toán pháp lý', reason:'Doanh nghiệp closing năm cần thêm pháp chế và due diligence.', action:'Nộp CV <b>tháng 8–9</b> để bắt kịp mùa closing.'},
+  'DV Thông tin':{title:'Dịch vụ thông tin', pattern:'Tương tự CNTT — cao Q1, Q2, Q3', reason:'Cycles ngắn, dự án đa dạng — chu kỳ tuyển dụng "loãng" hơn CNTT thuần.', action:'Nộp CV <b>cuối năm hoặc T6</b> — linh hoạt theo dự án.'},
+  'Xây dựng':{title:'Xây dựng', pattern:'Cao điểm Q2–Q3 (T4–T8) — mùa thi công', reason:'Mùa khô là mùa xây dựng — dự án triển khai cần thêm kỹ sư + giám sát.', action:'Nộp CV <b>tháng 3–4</b> để bắt kịp mùa thi công.'},
+  'Y tế':{title:'Y tế', pattern:'Cao T3 (sau Tết) và T9 (đầu năm học)', reason:'Tổ chức y tế ramp-up sau Tết và bắt đầu năm học mới.', action:'Nộp CV <b>tháng 2</b> để được phỏng vấn sớm đầu T3.'},
+  'Giáo dục':{title:'Giáo dục', pattern:'Cao T5–T8 trước năm học mới', reason:'Tuyển dụng giáo viên/giảng viên trước năm học bắt đầu T9.', action:'Nộp CV <b>tháng 4–5</b> để kịp PV và onboarding cho năm học mới.'},
+  'Sản xuất':{title:'Sản xuất & Kỹ thuật', pattern:'Ổn định cả năm, nhích cao Q2–Q3', reason:'Sản xuất theo đơn hàng — không có chu kỳ gắt như văn phòng.', action:'<b>Linh hoạt</b> — nộp CV bất kỳ lúc nào, ưu tiên Q2.'}
+};
+function hm2Color(v){
+  if(v>=3) return '#7C3AED';
+  if(v>=2) return '#A78BFA';
+  if(v>=1) return '#DDD6FE';
+  if(v>=0) return '#F3E8FF';
+  return '#BAE6FD';
+}
+function hm2TextColor(v){ return v>=2?'#fff':'#475569'; }
+function renderHM2(){
+  const tbody = document.getElementById('hm2Body');
+  let html = '';
+  HM2_INDUSTRIES.forEach(ind=>{
+    const row = HM2_DATA[ind];
+    let cells = `<td class="label">${ind}</td>`;
+    row.forEach(v=>{
+      cells += `<td class="cell" style="background:${hm2Color(v)};color:${hm2TextColor(v)}">${v>=0?'+':''}${v}</td>`;
+    });
+    html += `<tr onclick="selectHM2('${ind}')">${cells}</tr>`;
+  });
+  tbody.innerHTML = html;
+}
+function selectHM2(ind){
+  const tbody = document.getElementById('hm2Body');
+  const rows = tbody.querySelectorAll('tr');
+  rows.forEach(r=>r.classList.remove('hm2-active','dim'));
+  rows.forEach((r,i)=>{
+    if(HM2_INDUSTRIES[i] === ind) r.classList.add('hm2-active');
+    else r.classList.add('dim');
+  });
+  const e = HM2_EXPLAIN[ind];
+  const panel = document.getElementById('hm2Panel');
+  panel.innerHTML = `
+    <div class="panel-tag">Diễn giải</div>
+    <h5>${e.title}</h5>
+    <div class="pattern">${e.pattern}</div>
+    <div class="reason">${e.reason}</div>
+    <div class="action">${e.action}</div>
+  `;
+}
+renderHM2();
+
+const BIP_INDS = [
+  {n:'CNTT',c:'#8B5CF6'},
+  {n:'Marketing',c:'#EC4899'},
+  {n:'Bán lẻ',c:'#F59E0B'},
+  {n:'Tài chính',c:'#06B6D4'},
+  {n:'Pháp luật',c:'#10B981'},
+  {n:'DV Thông tin',c:'#6366F1'},
+  {n:'Xây dựng',c:'#F97316'},
+  {n:'Y tế',c:'#EF4444'},
+  {n:'Giáo dục',c:'#84CC16'},
+  {n:'Sản xuất',c:'#94A3B8'}
+];
+const BIP_SKILLS = ['Kỹ năng số','Python/SQL','Leadership','Agile/Scrum','Financial model','Marketing tools','AI/NLP','Legal/Audit','BIM/AutoCAD','Data analytics'];
+const BIP_MAT = [
+  [3,3,2,2,0,0,3,0,0,3],
+  [3,1,2,1,0,3,2,0,0,2],
+  [2,0,1,0,1,2,0,0,0,1],
+  [2,2,2,1,3,0,1,1,0,3],
+  [2,0,2,0,0,0,0,3,0,1],
+  [3,2,1,2,0,1,2,0,0,2],
+  [1,0,2,0,0,0,0,0,3,1],
+  [2,0,1,0,0,0,1,0,0,1],
+  [2,0,3,0,0,1,0,0,0,1],
+  [2,0,2,1,0,0,0,0,2,1]
+];
+function renderBipartite(filterIdx){
+  const svg = document.getElementById('bipSVG');
+  const W = 900, H = 580;
+  const leftX = 80, rightX = W - 80;
+  const indH = (H-80) / BIP_INDS.length;
+  const skillH = (H-80) / BIP_SKILLS.length;
+  let html = '';
+  for(let i=0;i<BIP_INDS.length;i++){
+    for(let s=0;s<BIP_SKILLS.length;s++){
+      const w = BIP_MAT[i][s];
+      if(w === 0) continue;
+      const y1 = 50 + i*indH + indH/2;
+      const y2 = 50 + s*skillH + skillH/2;
+      const cx1 = leftX + 100;
+      const cx2 = rightX - 100;
+      const dim = filterIdx !== null && filterIdx !== i;
+      const opacity = dim ? 0.05 : (w===3?0.85:w===2?0.55:0.35);
+      const sw = w === 3 ? 2.5 : w === 2 ? 1.6 : 0.9;
+      const path = `M ${leftX+80} ${y1} C ${cx1} ${y1}, ${cx2} ${y2}, ${rightX-80} ${y2}`;
+      html += `<path d="${path}" stroke="${BIP_INDS[i].c}" stroke-width="${sw}" fill="none" opacity="${opacity}"/>`;
+    }
+  }
+  BIP_INDS.forEach((ind,i)=>{
+    const y = 50 + i*indH + indH/2;
+    const dim = filterIdx !== null && filterIdx !== i;
+    const opacity = dim ? 0.25 : 1;
+    html += `
+      <g style="opacity:${opacity}">
+        <rect x="${leftX-2}" y="${y-14}" width="84" height="28" rx="6" fill="${ind.c}" />
+        <text x="${leftX+40}" y="${y+4}" fill="#fff" font-size="11" font-weight="700" text-anchor="middle">${ind.n}</text>
+      </g>
+    `;
+  });
+  BIP_SKILLS.forEach((sk,s)=>{
+    const y = 50 + s*skillH + skillH/2;
+    let highlight = false;
+    if(filterIdx !== null) highlight = BIP_MAT[filterIdx][s] > 0;
+    const opacity = filterIdx !== null && !highlight ? 0.25 : 1;
+    const fill = highlight ? '#8B5CF6' : '#F3E8FF';
+    const stroke = highlight ? '#7C3AED' : '#C4B5FD';
+    const txtColor = highlight ? '#fff' : '#6D28D9';
+    html += `
+      <g style="opacity:${opacity}">
+        <rect x="${rightX-82}" y="${y-13}" width="84" height="26" rx="6" fill="${fill}" stroke="${stroke}" stroke-width="1"/>
+        <text x="${rightX-40}" y="${y+4}" fill="${txtColor}" font-size="10" font-weight="700" text-anchor="middle">${sk}</text>
+      </g>
+    `;
+  });
+  svg.innerHTML = html;
+}
+(function initBip(){
+  const sel = document.getElementById('bipFilter');
+  BIP_INDS.forEach((ind,i)=>{
+    const opt = document.createElement('option');
+    opt.value = i; opt.textContent = ind.n;
+    sel.appendChild(opt);
+  });
+  sel.onchange = ()=>{
+    const v = sel.value;
+    renderBipartite(v === 'all' ? null : parseInt(v));
+  };
+  renderBipartite(null);
+})();
+
+const SKILL_LOOKUP = {
+  'Lập trình & CNTT':[
+    {lv:1,exp:'6–12 tháng',title:'Foundation Dev',skills:['HTML/CSS/JS','Git','IDE/Terminal','Linux cơ bản']},
+    {lv:2,exp:'1,5–3 năm',title:'Junior Engineer',skills:['React/Vue','REST API','SQL','Unit testing','Docker basic']},
+    {lv:3,exp:'4–6 năm',title:'Senior Engineer',skills:['System design','Cloud (AWS/GCP)','CI/CD','Performance','Mentoring']},
+    {lv:4,exp:'8–12 năm',title:'Tech Lead/Architect',skills:['Architecture','Engineering leadership','Roadmap','Hiring','Stakeholder mgmt']}
+  ],
+  'Quảng cáo & Marketing':[
+    {lv:1,exp:'6–12 tháng',title:'Marketing Associate',skills:['Content writing','Social media','Canva/tools','Analytics cơ bản']},
+    {lv:2,exp:'1,5–3 năm',title:'Marketing Specialist',skills:['SEO/SEM','FB/Google Ads','Email marketing','A/B testing']},
+    {lv:3,exp:'4–6 năm',title:'Senior Marketing',skills:['Brand strategy','Performance marketing','Data analytics','Budget mgmt']},
+    {lv:4,exp:'8–12 năm',title:'Marketing Director',skills:['CMO skills','Go-to-market','Team leadership','P&L ownership']}
+  ],
+  'Bán lẻ':[
+    {lv:1,exp:'6–12 tháng',title:'Sales Associate',skills:['Customer service','POS','Inventory basics','Product knowledge']},
+    {lv:2,exp:'1,5–3 năm',title:'Senior Associate',skills:['Sales techniques','CRM','Merchandising','KPI tracking']},
+    {lv:3,exp:'4–6 năm',title:'Store Manager',skills:['Category mgmt','Pricing strategy','Vendor mgmt','Team supervision']},
+    {lv:4,exp:'8–12 năm',title:'Retail Director',skills:['Retail strategy','P&L mgmt','Omnichannel','Business development']}
+  ],
+  'Tài chính & BH':[
+    {lv:1,exp:'6–12 tháng',title:'Finance Analyst',skills:['Excel tài chính','BCTC cơ bản','Kế toán cơ bản','IFRS intro']},
+    {lv:2,exp:'1,5–3 năm',title:'Senior Analyst',skills:['Financial modeling','Valuation','Risk assessment','Bloomberg']},
+    {lv:3,exp:'4–6 năm',title:'Finance Manager',skills:['Portfolio mgmt','Derivatives','Due diligence','Compliance']},
+    {lv:4,exp:'8–12 năm',title:'Finance Director',skills:['Investment strategy','Capital allocation','Board presentation','M&A']}
+  ],
+  'Pháp luật & KT':[
+    {lv:1,exp:'6–12 tháng',title:'Legal Assistant',skills:['Legal research','Contract drafting','Case docs','VBPL']},
+    {lv:2,exp:'1,5–3 năm',title:'Junior Lawyer',skills:['Contract negotiation','Corporate law','Compliance framework','Litigation support']},
+    {lv:3,exp:'4–6 năm',title:'Senior Lawyer',skills:['M&A deals','Regulatory strategy','International law','Expert testimony']},
+    {lv:4,exp:'8–12 năm',title:'Partner/GC',skills:['Legal strategy','Partner track','Client mgmt','Policy advocacy']}
+  ],
+  'Dịch vụ thông tin':[
+    {lv:1,exp:'6–12 tháng',title:'Data Associate',skills:['Excel advanced','SQL cơ bản','Report writing','Data entry']},
+    {lv:2,exp:'1,5–3 năm',title:'Data Analyst',skills:['Python/R basics','Tableau/Power BI','Statistical analysis','ETL basics']},
+    {lv:3,exp:'4–6 năm',title:'Senior Analyst',skills:['Machine learning','Data pipeline','Advanced analytics','Storytelling']},
+    {lv:4,exp:'8–12 năm',title:'Head of Data',skills:['Data strategy','AI roadmap','CDO skills','Cross-functional leadership']}
+  ],
+  'Xây dựng':[
+    {lv:1,exp:'6–12 tháng',title:'Site Engineer',skills:['AutoCAD basics','Construction drawings','Site supervision','Safety standards']},
+    {lv:2,exp:'1,5–3 năm',title:'Project Engineer',skills:['BIM (Revit)','MS Project','Cost estimation','QC/QA']},
+    {lv:3,exp:'4–6 năm',title:'Project Manager',skills:['PMP','Contract mgmt','Technical design review','Team lead']},
+    {lv:4,exp:'8–12 năm',title:'Program Director',skills:['Program mgmt','Business development','Stakeholder mgmt','P&L']}
+  ],
+  'Y tế':[
+    {lv:1,exp:'6–12 tháng',title:'Junior Practitioner',skills:['Clinical knowledge','Patient care','Medical docs','Basic diagnostics']},
+    {lv:2,exp:'1,5–3 năm',title:'Specialist',skills:['Specialized clinical','EMR systems','Evidence-based medicine','Research basics']},
+    {lv:3,exp:'4–6 năm',title:'Senior Specialist',skills:['Subspecialty expertise','Clinical leadership','QI','Training others']},
+    {lv:4,exp:'8–12 năm',title:'Department Head',skills:['Department mgmt','Healthcare strategy','Medical education','Policy']}
+  ],
+  'Giáo dục':[
+    {lv:1,exp:'6–12 tháng',title:'Junior Teacher',skills:['Curriculum delivery','Classroom mgmt','Assessment design','LMS basics']},
+    {lv:2,exp:'1,5–3 năm',title:'Senior Teacher',skills:['Curriculum design','Student counseling','Learning analytics','EdTech tools']},
+    {lv:3,exp:'4–6 năm',title:'Lead Educator',skills:['Program development','Academic leadership','Research','Grant writing']},
+    {lv:4,exp:'8–12 năm',title:'Education Director',skills:['Institutional strategy','Academic admin','Policy engagement','Mentoring']}
+  ],
+  'Sản xuất & Kỹ thuật':[
+    {lv:1,exp:'6–12 tháng',title:'Junior Engineer',skills:['Machine operation','Technical drawing','QC inspection','Safety procedures']},
+    {lv:2,exp:'1,5–3 năm',title:'Process Engineer',skills:['Lean/5S','SPC','CAD/CAM','Maintenance planning']},
+    {lv:3,exp:'4–6 năm',title:'Production Manager',skills:['Six Sigma','Production planning','Supply chain','Team supervision']},
+    {lv:4,exp:'8–12 năm',title:'Plant Director',skills:['Factory mgmt','P&L','Capacity planning','Tech investment']}
+  ],
+  'Nhân sự (HR)':[
+    {lv:1,exp:'6–12 tháng',title:'HR Associate',skills:['Recruitment basics','HR docs','Payroll basics','Onboarding']},
+    {lv:2,exp:'1,5–3 năm',title:'HR Specialist',skills:['Talent acquisition','Performance mgmt','HRIS','Labor law VN']},
+    {lv:3,exp:'4–6 năm',title:'HR Manager',skills:['HR strategy','OD','C&B','Training design']},
+    {lv:4,exp:'8–12 năm',title:'CHRO',skills:['Culture transformation','Board-level HR','M&A integration','People strategy']}
+  ],
+  'Sales & Bán hàng':[
+    {lv:1,exp:'6–12 tháng',title:'Sales Rep',skills:['Prospecting','Cold calling','CRM basics','Product knowledge']},
+    {lv:2,exp:'1,5–3 năm',title:'Account Executive',skills:['Solution selling','Negotiation','Territory mgmt','Forecasting']},
+    {lv:3,exp:'4–6 năm',title:'Senior Account Mgr',skills:['Key account mgmt','Sales strategy','Team coaching','Enterprise deals']},
+    {lv:4,exp:'8–12 năm',title:'Sales Director',skills:['Commercial leadership','P&L','Channel strategy','Partnership']}
+  ],
+  'Logistics & Vận tải':[
+    {lv:1,exp:'6–12 tháng',title:'Logistics Coord',skills:['Customs docs','Warehouse basics','Incoterms','WMS']},
+    {lv:2,exp:'1,5–3 năm',title:'Logistics Specialist',skills:['Supply chain planning','Freight mgmt','SAP','Vendor coordination']},
+    {lv:3,exp:'4–6 năm',title:'Operations Manager',skills:['Network optimization','3PL mgmt','S&OP','Project logistics']},
+    {lv:4,exp:'8–12 năm',title:'Supply Chain Director',skills:['SC strategy','Digital transformation','Regional ops','Cost optimization']}
+  ],
+  'Ngân hàng':[
+    {lv:1,exp:'6–12 tháng',title:'Banking Associate',skills:['Banking products','Credit basics','AML/KYC','Customer service']},
+    {lv:2,exp:'1,5–3 năm',title:'Credit Officer',skills:['Credit analysis','Trade finance','Risk assessment','Relationship banking']},
+    {lv:3,exp:'4–6 năm',title:'Senior Banker',skills:['Portfolio mgmt','Corporate banking','Basel compliance','Team leadership']},
+    {lv:4,exp:'8–12 năm',title:'Banking Director',skills:['Banking strategy','P&L mgmt','Regulatory relations','M&A banking']}
+  ],
+  'Bảo hiểm':[
+    {lv:1,exp:'6–12 tháng',title:'Insurance Associate',skills:['Insurance products','Underwriting basics','Claims processing','Customer service']},
+    {lv:2,exp:'1,5–3 năm',title:'Underwriter',skills:['Risk assessment','Actuarial basics','Policy analysis','Broker relations']},
+    {lv:3,exp:'4–6 năm',title:'Senior Underwriter',skills:['Portfolio underwriting','Reinsurance','Compliance','Technical lead']},
+    {lv:4,exp:'8–12 năm',title:'Insurance Director',skills:['Insurance strategy','Product development','Regulatory leadership','BD']}
+  ],
+  'Bất động sản':[
+    {lv:1,exp:'6–12 tháng',title:'Property Associate',skills:['Property research','Market analysis','CRM','Customer tours']},
+    {lv:2,exp:'1,5–3 năm',title:'Property Consultant',skills:['Transaction mgmt','Investment analysis','Valuation','Legal docs']},
+    {lv:3,exp:'4–6 năm',title:'Senior Consultant',skills:['Portfolio mgmt','Development oversight','Market strategy','Client advisory']},
+    {lv:4,exp:'8–12 năm',title:'Real Estate Director',skills:['RE strategy','Fund mgmt','Institutional clients','BD']}
+  ],
+  'Truyền thông & PR':[
+    {lv:1,exp:'6–12 tháng',title:'PR Associate',skills:['Press release','Social media','Media monitoring','Event support']},
+    {lv:2,exp:'1,5–3 năm',title:'PR Specialist',skills:['Media relations','Crisis comm basics','Content strategy','Influencer mgmt']},
+    {lv:3,exp:'4–6 năm',title:'PR Manager',skills:['PR strategy','Corporate comm','Reputation mgmt','C-suite advisory']},
+    {lv:4,exp:'8–12 năm',title:'Comms Director',skills:['Comm leadership','Brand strategy','Agency mgmt','Stakeholder engagement']}
+  ],
+  'Khách sạn & Du lịch':[
+    {lv:1,exp:'6–12 tháng',title:'Hospitality Associate',skills:['Guest service','PMS (Opera)','Revenue basics','F&B service']},
+    {lv:2,exp:'1,5–3 năm',title:'Hotel Specialist',skills:['Revenue mgmt','OTA channels','Event mgmt','Front office']},
+    {lv:3,exp:'4–6 năm',title:'Hotel Manager',skills:['Hotel ops','Yield mgmt','GM skills','Brand standards']},
+    {lv:4,exp:'8–12 năm',title:'Hotel Director',skills:['Asset mgmt','Group strategy','Luxury positioning','M&A hospitality']}
+  ],
+  'Dược phẩm':[
+    {lv:1,exp:'6–12 tháng',title:'Medical Rep',skills:['Drug knowledge','Pharmacovigilance','Sales calls','Regulatory basics']},
+    {lv:2,exp:'1,5–3 năm',title:'Medical Specialist',skills:['Medical affairs','Clinical data','KOL mgmt','Market access']},
+    {lv:3,exp:'4–6 năm',title:'Senior Pharma Mgr',skills:['Brand mgmt pharma','Medical education','Regulatory strategy','Health economics']},
+    {lv:4,exp:'8–12 năm',title:'Pharma Director',skills:['Pharma strategy','Pipeline mgmt','Medical director','Board-level']}
+  ],
+  'Công nghệ sinh học':[
+    {lv:1,exp:'6–12 tháng',title:'Lab Associate',skills:['Lab skills','Molecular biology','Data recording','GLP/GMP']},
+    {lv:2,exp:'1,5–3 năm',title:'Research Scientist',skills:['Cell culture','Analytical techniques','Bioinformatics','Research protocols']},
+    {lv:3,exp:'4–6 năm',title:'Senior Scientist',skills:['R&D leadership','IP mgmt','FDA/ISO','Grant mgmt']},
+    {lv:4,exp:'8–12 năm',title:'Biotech Director',skills:['Biotech strategy','Licensing deals','CTO/CSO','Investor relations']}
+  ],
+  'Năng lượng':[
+    {lv:1,exp:'6–12 tháng',title:'Energy Engineer',skills:['Electrical/mechanical','Energy monitoring','ATEX safety','Technical docs']},
+    {lv:2,exp:'1,5–3 năm',title:'Project Engineer',skills:['Energy auditing','Project engineering','Renewable systems','Grid mgmt']},
+    {lv:3,exp:'4–6 năm',title:'Senior Engineer',skills:['Energy strategy','PMP','Regulatory compliance','Technical leadership']},
+    {lv:4,exp:'8–12 năm',title:'Energy Director',skills:['Energy portfolio','BD','Government relations','Investment strategy']}
+  ],
+  'Môi trường & Bền vững':[
+    {lv:1,exp:'6–12 tháng',title:'Environmental Officer',skills:['Environmental monitoring','EIA basics','ISO 14001','Reporting']},
+    {lv:2,exp:'1,5–3 năm',title:'Sustainability Specialist',skills:['GRI/ESG reporting','Carbon accounting','Waste mgmt','Policy analysis']},
+    {lv:3,exp:'4–6 năm',title:'ESG Manager',skills:['ESG strategy','Stakeholder engagement','Supply chain sustainability','Impact measurement']},
+    {lv:4,exp:'8–12 năm',title:'CSO',skills:['Net-zero strategy','Regulatory engagement','Board reporting','Innovation']}
+  ],
+  'Nông nghiệp':[
+    {lv:1,exp:'6–12 tháng',title:'Agronomy Associate',skills:['Crop knowledge','Pesticide application','Farm equipment','Basic agronomy']},
+    {lv:2,exp:'1,5–3 năm',title:'Agronomy Specialist',skills:['Precision agriculture','Supply chain','Quality standards','GIS mapping']},
+    {lv:3,exp:'4–6 năm',title:'Farm Manager',skills:['Farm mgmt','AgriFinance','Export compliance','Team supervision']},
+    {lv:4,exp:'8–12 năm',title:'Agri Director',skills:['Agri strategy','Market development','Policy engagement','Investment planning']}
+  ],
+  'Thực phẩm & Đồ uống':[
+    {lv:1,exp:'6–12 tháng',title:'F&B Associate',skills:['HACCP','Production ops','Quality inspection','Inventory']},
+    {lv:2,exp:'1,5–3 năm',title:'F&B Specialist',skills:['Recipe development','VSATP compliance','Supply chain','Cost mgmt']},
+    {lv:3,exp:'4–6 năm',title:'Brand Manager',skills:['Product mgmt','Brand mgmt','Distribution strategy','Innovation']},
+    {lv:4,exp:'8–12 năm',title:'F&B Director',skills:['F&B strategy','Portfolio mgmt','International expansion','P&L']}
+  ],
+  'Thời trang & Làm đẹp':[
+    {lv:1,exp:'6–12 tháng',title:'Fashion Associate',skills:['Product knowledge','Visual merchandising','Customer styling','Trend research']},
+    {lv:2,exp:'1,5–3 năm',title:'Buyer/Merchandiser',skills:['Buying & planning','Brand partnerships','E-commerce ops','Social commerce']},
+    {lv:3,exp:'4–6 năm',title:'Senior Manager',skills:['Collection strategy','Licensing mgmt','Creative direction','Regional expansion']},
+    {lv:4,exp:'8–12 năm',title:'Fashion Director',skills:['Fashion strategy','Brand leadership','Retail transformation','M&A']}
+  ],
+  'Thiết kế & Sáng tạo':[
+    {lv:1,exp:'6–12 tháng',title:'Junior Designer',skills:['Adobe CC','Design fundamentals','Branding basics','Portfolio building']},
+    {lv:2,exp:'1,5–3 năm',title:'Designer',skills:['Figma UX/UI','Motion graphics','Brand identity','Client comm']},
+    {lv:3,exp:'4–6 năm',title:'Creative Lead',skills:['Creative direction','Design strategy','Team leadership','Pitch presentation']},
+    {lv:4,exp:'8–12 năm',title:'Creative Director',skills:['Creative leadership','Innovation strategy','Studio mgmt','BD']}
+  ],
+  'Nghiên cứu & Tư vấn':[
+    {lv:1,exp:'6–12 tháng',title:'Research Associate',skills:['Desk research','Data collection','Presentation','Excel/SPSS']},
+    {lv:2,exp:'1,5–3 năm',title:'Research Consultant',skills:['Qualitative/quantitative','Report writing','Client mgmt','Statistical analysis']},
+    {lv:3,exp:'4–6 năm',title:'Senior Consultant',skills:['Research design','Proposal writing','Expert synthesis','Stakeholder mgmt']},
+    {lv:4,exp:'8–12 năm',title:'Principal Consultant',skills:['Consulting leadership','BD','Thought leadership','Senior advisory']}
+  ],
+  'Giải trí & Truyền thông số':[
+    {lv:1,exp:'6–12 tháng',title:'Content Creator',skills:['Content creation','Video editing','Social platforms','Audience analytics']},
+    {lv:2,exp:'1,5–3 năm',title:'Content Strategist',skills:['Multi-platform strategy','Influencer marketing','Monetization','Creator tools']},
+    {lv:3,exp:'4–6 năm',title:'Content Director',skills:['Content strategy','Platform mgmt','IP development','Community building']},
+    {lv:4,exp:'8–12 năm',title:'Media Director',skills:['Digital media leadership','M&A media','Platform strategy','Investor relations']}
+  ],
+  'Xuất nhập khẩu':[
+    {lv:1,exp:'6–12 tháng',title:'Import/Export Officer',skills:['Import/export procedures','HS code','Customs declaration','Document prep']},
+    {lv:2,exp:'1,5–3 năm',title:'Trade Specialist',skills:['Trade compliance','Letter of credit','Freight forwarding','SAP GTS']},
+    {lv:3,exp:'4–6 năm',title:'Trade Manager',skills:['Trade strategy','Market access','Risk mgmt','Team supervision']},
+    {lv:4,exp:'8–12 năm',title:'Trade Director',skills:['Global trade strategy','FTA optimization','Government relations','BD']}
+  ],
+  'Fintech':[
+    {lv:1,exp:'6–12 tháng',title:'Fintech Associate',skills:['Fintech products','Basic coding','UX awareness','Regulatory basics']},
+    {lv:2,exp:'1,5–3 năm',title:'Product Specialist',skills:['API integration','Payment systems','Data analysis','Product mgmt basics']},
+    {lv:3,exp:'4–6 năm',title:'Product Manager',skills:['Product strategy','RegTech','ML for finance','Team lead']},
+    {lv:4,exp:'8–12 năm',title:'Fintech VP',skills:['Fintech leadership','Fundraising','Regulatory relations','Portfolio']}
+  ],
+  'Chăm sóc sức khỏe':[
+    {lv:1,exp:'6–12 tháng',title:'Healthcare Associate',skills:['Health assessment','Patient engagement','Health education','EMR basics']},
+    {lv:2,exp:'1,5–3 năm',title:'Care Coordinator',skills:['Care coordination','Clinical guidelines','Population health','Telehealth']},
+    {lv:3,exp:'4–6 năm',title:'Care Program Mgr',skills:['Care program mgmt','QI','Health analytics','Leadership']},
+    {lv:4,exp:'8–12 năm',title:'Healthcare Director',skills:['Health system strategy','Value-based care','Policy engagement','Innovation']}
+  ],
+  'Chăm sóc sức khỏe tư nhân':[
+    {lv:1,exp:'6–12 tháng',title:'Clinic Associate',skills:['Clinic ops','Patient experience','Insurance billing','Service quality']},
+    {lv:2,exp:'1,5–3 năm',title:'Clinic Specialist',skills:['Clinic mgmt','Healthcare marketing','Revenue cycle','Team supervision']},
+    {lv:3,exp:'4–6 năm',title:'Clinic Manager',skills:['Multi-site mgmt','Brand development','Partnership mgmt','Financial planning']},
+    {lv:4,exp:'8–12 năm',title:'Healthcare Business Dir',skills:['Healthcare business strategy','Expansion','M&A','Investor relations']}
+  ]
+};
+(function initSkillLookup(){
+  const sel = document.getElementById('skillIndustry');
+  Object.keys(SKILL_LOOKUP).forEach(ind=>{
+    const opt = document.createElement('option');
+    opt.value = ind; opt.textContent = ind;
+    sel.appendChild(opt);
+  });
+  sel.onchange = ()=>renderSkillCards(sel.value);
+  renderSkillCards(Object.keys(SKILL_LOOKUP)[0]);
+})();
+function renderSkillCards(ind){
+  const arr = SKILL_LOOKUP[ind] || [];
+  const wrap = document.getElementById('skillCards');
+  wrap.innerHTML = arr.map(d=>`
+    <div class="skill-card" data-lv="${d.lv}">
+      <div class="lv-tag">Cấp ${d.lv}</div>
+      <div class="lv-exp">${d.exp}</div>
+      <div class="lv-title">${d.title}</div>
+      <div class="skill-pills">${d.skills.map(s=>`<span class="skill-pill">${s}</span>`).join('')}</div>
+    </div>
+  `).join('');
+}
+
+(function(){
+  const CERT_GROUPS = [
+    {n:'Kỹ năng số cơ bản', c:'#8B5CF6', desc:'Microsoft Office, Google Workspace, kỹ năng số nền tảng — chứng chỉ phổ biến nhất'},
+    {n:'Công nghệ thông tin', c:'#06B6D4', desc:'AWS, Azure, Cisco, lập trình — domain expertise của ngành CNTT'},
+    {n:'Quản lý dự án', c:'#F59E0B', desc:'PMP, PRINCE2, Scrum Master — chứng chỉ leadership/coordination'},
+    {n:'Phân tích dữ liệu', c:'#EC4899', desc:'Power BI, Tableau, Google Analytics, SQL — bùng nổ sau 2020'},
+    {n:'Kỹ năng mềm', c:'#10B981', desc:'Communication, Presentation, Negotiation — ít được cập nhật nhất'},
+    {n:'Tài chính & Kế toán', c:'#EF4444', desc:'CFA, ACCA, CPA — chứng chỉ chuyên môn ngành tài chính'},
+    {n:'Ngôn ngữ', c:'#6366F1', desc:'IELTS, TOEIC, ngoại ngữ khác — quan trọng cho ngành đa quốc gia'}
+  ];
+  const INDUSTRIES = ['CNTT','Marketing','Bán lẻ','Tài chính','Pháp luật','DV TT','Xây dựng','Y tế','Giáo dục','Sản xuất'];
+  const MAT = [
+    [5,5,4,4,4,5,3,4,4,3],
+    [5,3,2,2,1,4,2,2,2,2],
+    [4,3,2,3,2,3,4,3,3,3],
+    [5,3,2,4,2,4,1,2,2,2],
+    [2,2,2,2,2,2,2,2,2,2],
+    [1,2,3,5,4,2,2,2,2,2],
+    [3,4,3,3,3,3,2,3,4,2]
+  ];
+  const head = document.getElementById('bubbleHead');
+  head.innerHTML = '<th class="row">Nhóm chứng chỉ / Ngành</th>' + INDUSTRIES.map(i=>`<th>${i}</th>`).join('');
+  const body = document.getElementById('bubbleBody');
+  let html = '';
+  CERT_GROUPS.forEach((g,r)=>{
+    let row = `<td class="label">${g.n}</td>`;
+    MAT[r].forEach((v,c)=>{
+      if(v === 0){ row += '<td></td>'; return; }
+      const sz = 8 + v*7;
+      const opacity = 0.3 + v*0.14;
+      row += `<td><div class="bubble-cell"><div class="bubble" data-r="${r}" data-c="${c}" data-v="${v}" style="width:${sz}px;height:${sz}px;background:${g.c};opacity:${opacity}"></div></div></td>`;
+    });
+    html += `<tr>${row}</tr>`;
+  });
+  body.innerHTML = html;
+  const tip = document.getElementById('bubbleTip');
+  body.addEventListener('mouseover', e=>{
+    if(!e.target.classList.contains('bubble')) return;
+    const r = +e.target.dataset.r, c = +e.target.dataset.c, v = +e.target.dataset.v;
+    const lvLabel = v>=4?'Rất phổ biến' : v>=3?'Phổ biến' : v>=2?'Trung bình' : 'Ít';
+    tip.innerHTML = `<b>${CERT_GROUPS[r].n}</b> &times; <b>${INDUSTRIES[c]}</b><br>${lvLabel} (${v}/5)<br><span style="opacity:.7">${CERT_GROUPS[r].desc}</span>`;
+    tip.classList.add('show');
+  });
+  body.addEventListener('mousemove', e=>{
+    if(!tip.classList.contains('show')) return;
+    tip.style.left = (e.clientX + 14) + 'px';
+    tip.style.top = (e.clientY + 14) + 'px';
+  });
+  body.addEventListener('mouseout', e=>{
+    if(!e.target.classList.contains('bubble')) return;
+    tip.classList.remove('show');
+  });
+})();
+
+(function(){
+  const months = ['T1','T2','T3','T4','T5','T6','T7','T8','T9','T10','T11','T12'];
+  const seas = [1.08, 0.58, 1.12, 1.0, 0.92, 0.87, 0.82, 0.90, 0.98, 1.08, 1.14, 1.04];
+  const labels = [], values = [];
+  for(let y=2015;y<=2025;y++){
+    for(let m=0;m<12;m++){
+      labels.push(`${months[m]}/${String(y).slice(-2)}`);
+      const yearFrac = (y-2015) + m/12;
+      const trend = 90 + yearFrac*16;
+      let bump = 0;
+      if(y === 2020 && m >= 1 && m <= 7) bump = (m-1)*8;
+      if(y === 2020 && m >= 8) bump = 56 - (m-8)*5;
+      if(y === 2021 && m <= 1) bump = 26;
+      if(y === 2021 && m >= 2 && m <= 8) bump = 30 + (m-2)*16;
+      if(y === 2021 && m === 8) bump = 145;
+      if(y === 2021 && m >= 9) bump = 145 - (m-8)*30;
+      if(y === 2022 && m <= 3) bump = Math.max(0, 50 - m*15);
+      const val = Math.round(trend * seas[m] + bump);
+      values.push(Math.max(30, val));
+    }
+  }
+  const peakIdx = 80;
+  const covidStart = 78;
+  const covidEnd = 82;
+  const tetIdxs = [];
+  for(let y=2015;y<=2025;y++) tetIdxs.push((y-2015)*12 + 1);
+  const tetAnns = {};
+  tetIdxs.forEach((idx,k)=>{
+    tetAnns['tet'+k] = {
+      type:'line', scaleID:'x', value:idx,
+      borderColor:'rgba(139,92,246,0.18)', borderWidth:1, borderDash:[2,3]
+    };
+  });
+  const ctx = document.getElementById('chartCert').getContext('2d');
+  new Chart(ctx, {
+    type:'line',
+    data:{
+      labels,
+      datasets:[{
+        data:values,
+        borderColor:'#8B5CF6',
+        backgroundColor:(ctx)=>{
+          const chart = ctx.chart; if(!chart.chartArea) return 'rgba(139,92,246,0.1)';
+          const g = chart.ctx.createLinearGradient(0,chart.chartArea.top,0,chart.chartArea.bottom);
+          g.addColorStop(0,'rgba(139,92,246,0.35)');
+          g.addColorStop(1,'rgba(139,92,246,0.02)');
+          return g;
+        },
+        tension:.3, borderWidth:2, pointRadius:0, pointHoverRadius:5, fill:true
+      }]
+    },
+    options:{
+      responsive:true, maintainAspectRatio:false,
+      plugins:{
+        legend:{display:false},
+        tooltip:{ callbacks:{ label:c=>`${c.parsed.y} lượt` } },
+        annotation:{
+          annotations:Object.assign({
+            covidBox:{
+              type:'box', xMin:covidStart, xMax:covidEnd,
+              backgroundColor:'rgba(239,68,68,0.08)',
+              borderColor:'rgba(239,68,68,0.3)', borderWidth:1
+            },
+            peakLine:{
+              type:'line', scaleID:'x', value:peakIdx,
+              borderColor:'#EF4444', borderWidth:2, borderDash:[6,3],
+              label:{ display:true, content:`Đỉnh T9/2021 — ${values[peakIdx]} lượt`, position:'start',
+                backgroundColor:'#EF4444', color:'#fff', font:{size:11,weight:'700'}, padding:6, borderRadius:4, yAdjust:-12 }
+            },
+            tetLabel:{
+              type:'label', xValue:1, yValue:50,
+              content:['Tết — đáy hàng năm'], color:'#8B5CF6',
+              font:{size:10,weight:'600'}, backgroundColor:'rgba(255,255,255,0.85)', padding:4, borderRadius:4
+            },
+            growthLabel:{
+              type:'label', xValue:128, yValue:300,
+              content:['Xu hướng tăng dài hạn'], color:'#10B981',
+              font:{size:11,weight:'700'}, backgroundColor:'rgba(16,185,129,0.1)', padding:6, borderRadius:4,
+              borderColor:'rgba(16,185,129,0.4)', borderWidth:1
+            }
+          }, tetAnns)
+        }
+      },
+      scales:{
+        x:{
+          grid:{display:false},
+          ticks:{ maxTicksLimit:14, autoSkip:true, callback:function(v,i){
+            const lbl = labels[i]; if(!lbl) return '';
+            return lbl.startsWith('T1/') ? lbl.replace('T1/','20') : '';
+          }, font:{size:11} }
+        },
+        y:{ beginAtZero:true, grid:{color:COLORS.ink100}, title:{display:true,text:'Số lượt cập nhật',font:{size:11}} }
+      }
+    }
+  });
+})();
+
+(function(){
+  const C13_DATA = [
+    { name:'Kinh tế', value:9680, itemStyle:{color:'#8B5CF6'},
+      _desc:'22% tổng mẫu · Lộ trình thẳng nhất, ít chuyển dịch nhất.', _stat:'22%',
+      children:[
+        { name:'Tài chính/NH', value:5000, children:[
+          { name:'Ngân hàng', value:2800 },
+          { name:'Bảo hiểm', value:1200 },
+          { name:'Đầu tư TC', value:1000 }
+        ]},
+        { name:'Phân tích', value:2680, children:[
+          { name:'Data Analyst', value:1500 },
+          { name:'Tư vấn TC', value:1180 }
+        ]},
+        { name:'Kinh doanh', value:2000, children:[
+          { name:'BD/Sales', value:1200 },
+          { name:'Mkt KT', value:800 }
+        ]}
+      ]},
+    { name:'CNTT', value:8800, itemStyle:{color:'#EC4899'},
+      _desc:'20% · Tỷ lệ ở lại ngành cao nhất.', _stat:'20%',
+      children:[
+        { name:'Lập trình', value:5000, children:[
+          { name:'Backend', value:2500 },
+          { name:'Frontend', value:1500 },
+          { name:'Full-stack', value:1000 }
+        ]},
+        { name:'Dữ liệu/AI', value:2300, children:[
+          { name:'Data Eng', value:1200 },
+          { name:'ML Eng', value:1100 }
+        ]},
+        { name:'Product', value:1500, children:[
+          { name:'PM', value:900 },
+          { name:'UX/UI', value:600 }
+        ]}
+      ]},
+    { name:'Kỹ thuật', value:7920, itemStyle:{color:'#06B6D4'},
+      _desc:'18% · Dịch chuyển sang CNTT phổ biến nhất.', _stat:'18%',
+      children:[
+        { name:'CNTT (chuyển)', value:3500, children:[
+          { name:'IT chuyển ngành', value:2000 },
+          { name:'Embedded/IoT', value:1500 }
+        ]},
+        { name:'Cơ khí/Điện', value:2500, children:[
+          { name:'Cơ khí', value:1500 },
+          { name:'Điện/TĐH', value:1000 }
+        ]},
+        { name:'Xây dựng', value:1920, children:[
+          { name:'Kỹ sư XD', value:1200 },
+          { name:'Kiến trúc', value:720 }
+        ]}
+      ]},
+    { name:'Ngôn ngữ', value:6600, itemStyle:{color:'#F59E0B'},
+      _desc:'15% · Chuyển sang Marketing hoặc Giáo dục.', _stat:'15%',
+      children:[
+        { name:'Marketing', value:3000, children:[
+          { name:'Content Mkt', value:1800 },
+          { name:'Digital Mkt', value:1200 }
+        ]},
+        { name:'Giáo dục', value:2000, children:[
+          { name:'Giảng viên', value:1200 },
+          { name:'Giáo viên', value:800 }
+        ]},
+        { name:'Dịch thuật', value:1600, children:[
+          { name:'Phiên dịch', value:900 },
+          { name:'Biên dịch', value:700 }
+        ]}
+      ]},
+    { name:'Pháp luật', value:4400, itemStyle:{color:'#EF4444'},
+      _desc:'10% · Tỷ lệ rời ngành cao nhất.', _stat:'10%',
+      children:[
+        { name:'HR/Compliance', value:1800, children:[
+          { name:'HR Spec', value:1100 },
+          { name:'Compliance', value:700 }
+        ]},
+        { name:'Kinh doanh', value:1600, children:[
+          { name:'BD Mgr', value:900 },
+          { name:'Sales B2B', value:700 }
+        ]},
+        { name:'Luật sư', value:1000, children:[
+          { name:'Luật TM', value:600 },
+          { name:'Luật LĐ', value:400 }
+        ]}
+      ]},
+    { name:'Y dược', value:4400, itemStyle:{color:'#10B981'},
+      _desc:'10% · Chủ yếu ở lại ngành Y tế hoặc Dược.', _stat:'10%',
+      children:[
+        { name:'Y tế', value:2500, children:[
+          { name:'Bác sĩ', value:1500 },
+          { name:'Y tá/ĐD', value:1000 }
+        ]},
+        { name:'Dược phẩm', value:1900, children:[
+          { name:'Dược sĩ', value:1000 },
+          { name:'Trình dược', value:900 }
+        ]}
+      ]},
+    { name:'Xã hội', value:2200, itemStyle:{color:'#6366F1'},
+      _desc:'5% · Phân tán sang Giáo dục, Truyền thông và NGO.', _stat:'5%',
+      children:[
+        { name:'Giáo dục', value:900, children:[
+          { name:'Công tác XH', value:500 },
+          { name:'Nghiên cứu', value:400 }
+        ]},
+        { name:'Truyền thông', value:800, children:[
+          { name:'Báo chí', value:500 },
+          { name:'PR', value:300 }
+        ]},
+        { name:'NGO', value:500, children:[
+          { name:'Phi lợi nhuận', value:300 },
+          { name:'Cộng đồng', value:200 }
+        ]}
+      ]}
+  ];
+  const sun = echarts.init(document.getElementById('chartSunburst'));
+  sun.setOption({
+    tooltip:{
+      formatter:(p)=>`<b>${p.name}</b><br>${p.value.toLocaleString()} hồ sơ`,
+      backgroundColor:'rgba(15,23,42,0.95)', textStyle:{color:'#fff',fontSize:12}, borderWidth:0
+    },
+    series:[{
+      type:'sunburst',
+      data:C13_DATA,
+      radius:[20,'92%'],
+      center:['50%','50%'],
+      label:{ rotate:'tangential', minAngle:8, fontSize:9, color:'#fff', fontWeight:600 },
+      itemStyle:{ borderColor:'#fff', borderWidth:1.5 },
+      levels:[
+        {},
+        { r0:'10%', r:'40%', label:{fontSize:11,fontWeight:'bold'} },
+        { r0:'40%', r:'70%', label:{fontSize:9} },
+        { r0:'70%', r:'92%', label:{fontSize:8,minAngle:5} }
+      ],
+      emphasis:{ focus:'ancestor' }
+    }]
+  });
+  const tag = document.getElementById('sunTag');
+  const title = document.getElementById('sunTitle');
+  const stat = document.getElementById('sunStat');
+  const desc = document.getElementById('sunDesc');
+  const back = document.getElementById('sunBack');
+  sun.on('click', (params)=>{
+    if(params.treePathInfo && params.treePathInfo.length > 1){
+      const root = params.treePathInfo[1].name;
+      const node = C13_DATA.find(d=>d.name === root);
+      if(node){
+        tag.textContent = `Vòng ${params.treePathInfo.length-1} · ${root}`;
+        title.textContent = params.name;
+        const total = 44000;
+        stat.textContent = ((params.value/total)*100).toFixed(1) + '%';
+        desc.textContent = node._desc + ' Click trở lại tâm để quay về tổng quan.';
+        back.classList.add('show');
+      }
+    }
+  });
+  back.onclick = ()=>{
+    sun.dispatchAction({type:'sunburstRootToNode',targetNode:''});
+    tag.textContent = 'Tổng mẫu';
+    title.textContent = '44.000 hồ sơ — 7 ngành học chính';
+    stat.textContent = '100%';
+    desc.textContent = 'Phân tích lộ trình từ ngành học → nghề đầu tiên → nghề hiện tại của 44.000 hồ sơ có đủ 3 thông tin. Click vào vòng 1 (ngành học) để drill-down vào lộ trình chi tiết của từng ngành.';
+    back.classList.remove('show');
+  };
+  window.addEventListener('resize',()=>sun.resize());
+})();
+
+document.querySelectorAll('nav.topnav a.pill').forEach(a=>{
+  a.addEventListener('click', e=>{
+    e.preventDefault();
+    const id = a.getAttribute('href').slice(1);
+    const el = document.getElementById(id);
+    if(el){
+      const top = el.getBoundingClientRect().top + window.pageYOffset - 70;
+      window.scrollTo({top, behavior:'smooth'});
+    }
+  });
+});
+</script>
+</body>
+</html>
